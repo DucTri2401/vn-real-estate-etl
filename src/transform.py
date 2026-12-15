@@ -63,6 +63,26 @@ def filter_area_outliers(df, area_col="area_m2"):
     print(f"filter_area_outliers: kept {is_valid.sum()}, removed {(~is_valid).sum()}")
     return df[is_valid].copy()
 
+OVER_10 = 11  # quy ước: "nhiều hơn 10" được mã hóa thành 11
+
+
+def parse_count(value, max_value=None):
+    """Tách số nguyên từ chuỗi như '4 phòng', '5', 'Nhiều hơn 10'.
+    Trả về None nếu không hợp lệ hoặc lớn hơn max_value."""
+    if pd.isna(value):
+        return None
+    text = str(value).strip().lower()
+    if text.startswith("nhiều hơn"):
+        n = OVER_10
+    else:
+        try:
+            n = int(float(text.split()[0]))
+        except (ValueError, IndexError):
+            return None
+    if max_value is not None and n > max_value:
+        return None
+    return n
+
 if __name__ == "__main__":
     assert parse_price("86,96 triệu/m²") == 86_960_000
     assert parse_price("115.000.000 đ/m²") == 115_000_000
@@ -92,4 +112,15 @@ if __name__ == "__main__":
     area_df = pd.DataFrame({"area_m2": [2, 10, 46, 1000, 111411]})
     result = filter_area_outliers(area_df)
     assert sorted(result["area_m2"]) == [10, 46, 1000]
+
+    # parse_count
+    assert parse_count("4 phòng") == 4
+    assert parse_count("nhiều hơn 10 phòng") == 11
+    assert parse_count("Nhiều hơn 10") == 11          # viết hoa
+    assert parse_count("5") == 5
+    assert parse_count("5.0") == 5
+    assert parse_count("45", max_value=11) is None    # vượt giới hạn
+    assert parse_count("8", max_value=11) == 8        # trong giới hạn
+    assert parse_count("") is None                    # chuỗi rỗng
+    assert parse_count(None) is None
     print("All tests passed!")
