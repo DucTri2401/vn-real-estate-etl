@@ -23,11 +23,35 @@ def parse_price(value):
     except ValueError:
         return None
 
+MIN_PRICE_M2 = 10_000_000
+MAX_PRICE_M2 = {
+    "Nhà ngõ, hẻm": 300_000_000,
+    "Nhà phố liền kề": 400_000_000,
+    "Nhà biệt thự": 500_000_000,
+    "Nhà mặt phố, mặt tiền": 1_000_000_000,
+}
+
+
+def filter_price_outliers(df, price_col="price_vnd_m2", type_col="Loại hình nhà ở"):
+    """Giữ các dòng có giá/m² nằm trong ngưỡng hợp lý theo từng loại nhà."""
+    max_allowed = df[type_col].map(MAX_PRICE_M2)
+    is_valid = (df[price_col] >= MIN_PRICE_M2) & (df[price_col] <= max_allowed)
+    print(f"filter_price_outliers: kept {is_valid.sum()}, removed {(~is_valid).sum()}")
+    return df[is_valid].copy()
 
 if __name__ == "__main__":
-    assert parse_price('86,96 triệu/m²') == 86_960_000
-    assert parse_price('115.000.000 đ/m²') == 115_000_000
-    assert parse_price('1,2 tỷ/m²') is None
-    assert parse_price('abv') is None
+    assert parse_price("86,96 triệu/m²") == 86_960_000
+    assert parse_price("115.000.000 đ/m²") == 115_000_000
+    assert parse_price("1,2 tỷ/m²") is None
+    assert parse_price("abc") is None
     assert parse_price(None) is None
-    print("All tests passed.")
+
+    test_df = pd.DataFrame({
+        "Loại hình nhà ở": ["Nhà ngõ, hẻm", "Nhà ngõ, hẻm", "Nhà ngõ, hẻm", "Nhà mặt phố, mặt tiền"],
+        "price_vnd_m2":    [5_000_000,      90_000_000,     500_000_000,    500_000_000],
+    })
+
+    result = filter_price_outliers(test_df)
+    assert len(result) == 2
+    assert sorted(result["price_vnd_m2"]) == [90_000_000, 500_000_000]
+    print("All tests passed!")
