@@ -1,5 +1,10 @@
 # vn-real-estate-etl
-ETL pipeline for Vietnam real estate data (Python + MySQL)
+
+ETL pipeline for Vietnam real estate data (Python + MySQL).
+
+## Data model
+
+```mermaid
 erDiagram
     districts ||--o{ wards : "có"
     wards ||--o{ listings : "có"
@@ -30,8 +35,9 @@ erDiagram
         int ward_id FK
         int house_type_id FK
         int legal_status_id FK
-        tinyint floors "NULL được"
-        tinyint bedrooms "NULL được"
+        tinyint floors "nullable"
+        tinyint bedrooms "nullable"
         decimal area_m2
         bigint price_vnd_m2
     }
+```
