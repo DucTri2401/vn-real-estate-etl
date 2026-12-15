@@ -83,6 +83,51 @@ def parse_count(value, max_value=None):
         return None
     return n
 
+COLUMN_NAMES = {
+    "Ngày": "posted_date",
+    "Địa chỉ": "address",
+    "Quận": "district",
+    "Huyện": "ward",
+    "Loại hình nhà ở": "house_type",
+    "Giấy tờ pháp lý": "legal_status",
+}
+FINAL_COLUMNS = list(COLUMN_NAMES.values()) + ["floors", "bedrooms", "area_m2", "price_vnd_m2"]
+
+
+def transform(df):
+    """Làm sạch toàn bộ dữ liệu thô, trả về bảng sạch sẵn sàng nạp vào database."""
+    print(f"transform: input {len(df)} rows")
+    out = df.copy()
+
+    # 1. Chuyển các cột dạng chữ sang số
+    out["price_vnd_m2"] = out["Giá/m2"].apply(parse_price)
+    out["area_m2"] = out["Diện tích"].apply(parse_area)
+    out["bedrooms"] = out["Số phòng ngủ"].apply(parse_count).astype("Int64")
+    out["floors"] = out["Số tầng"].apply(parse_count, max_value=11).astype("Int64")
+    out["Ngày"] = pd.to_datetime(out["Ngày"], errors="coerce")
+
+    # 2. Xử lý ô trống
+    out["Giấy tờ pháp lý"] = out["Giấy tờ pháp lý"].fillna("Không rõ")
+    before = len(out)
+    out = out.dropna(subset=["Địa chỉ", "Huyện"])
+    print(f"transform: removed {before - len(out)} rows missing address/ward")
+
+    # 3. Đổi tên cột sang tiếng Anh, không dấu
+    out = out.rename(columns=COLUMN_NAMES)
+
+    # 4. Lọc giá trị bất thường
+    out = filter_price_outliers(out, type_col="house_type")
+    out = filter_area_outliers(out)
+
+    # 5. Giữ cột cần thiết, bỏ dòng trùng lặp
+    out = out[FINAL_COLUMNS]
+    before = len(out)
+    out = out.drop_duplicates()
+    print(f"transform: removed {before - len(out)} duplicates")
+
+    print(f"transform: output {len(out)} rows")
+    return out
+
 if __name__ == "__main__":
     assert parse_price("86,96 triệu/m²") == 86_960_000
     assert parse_price("115.000.000 đ/m²") == 115_000_000
