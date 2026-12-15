@@ -4,7 +4,7 @@ def parse_price(value):
     """Chuyển chuỗi giá (VD: '86,96 triệu/m²') thành số VNĐ/m². Trả về None nếu không hợp lệ."""
     if pd.isna(value):
         return None
-    parts = str(value).split(maxsplit=1)
+    parts = str(value).strip().split(maxsplit=1)
     if len(parts) != 2:
         return None
     number, unit = parts
@@ -39,6 +39,20 @@ def filter_price_outliers(df, price_col="price_vnd_m2", type_col="Loại hình n
     print(f"filter_price_outliers: kept {is_valid.sum()}, removed {(~is_valid).sum()}")
     return df[is_valid].copy()
 
+def parse_area(value):
+    """Chuyển chuỗi diện tích (VD: '46 m²') thành số m². Trả về None nếu không hợp lệ."""
+    if pd.isna(value):
+        return None
+    parts = str(value).strip().split(maxsplit=1)
+    if len(parts) != 2 or parts[1] != "m²":
+        return None
+    number = parts[0]
+    number = number
+    try:
+        return float(number)
+    except ValueError:
+        return None
+
 if __name__ == "__main__":
     assert parse_price("86,96 triệu/m²") == 86_960_000
     assert parse_price("115.000.000 đ/m²") == 115_000_000
@@ -54,4 +68,13 @@ if __name__ == "__main__":
     result = filter_price_outliers(test_df)
     assert len(result) == 2
     assert sorted(result["price_vnd_m2"]) == [90_000_000, 500_000_000]
+
+    # parse_area
+    assert parse_area("46 m²") == 46.0                 # trường hợp bình thường
+    assert parse_area("  52 m²  ") == 52.0             # có khoảng trắng thừa
+    assert parse_area("45.5 m²") == 45.5               # CHỈ GIỮ nếu dấu chấm là phần thập phân
+    assert parse_area("46 ha") is None                 # đơn vị lạ
+    assert parse_area("46") is None                    # thiếu đơn vị
+    assert parse_area("abc m²") is None                # phần số không hợp lệ
+    assert parse_area(None) is None                    # ô trống
     print("All tests passed!")
