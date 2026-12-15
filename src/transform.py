@@ -53,6 +53,16 @@ def parse_area(value):
     except ValueError:
         return None
 
+MIN_AREA_M2 = 10
+MAX_AREA_M2 = 1000
+
+
+def filter_area_outliers(df, area_col="area_m2"):
+    """Giữ các dòng có diện tích nằm trong ngưỡng hợp lý."""
+    is_valid = df[area_col].between(MIN_AREA_M2, MAX_AREA_M2)
+    print(f"filter_area_outliers: kept {is_valid.sum()}, removed {(~is_valid).sum()}")
+    return df[is_valid].copy()
+
 if __name__ == "__main__":
     assert parse_price("86,96 triệu/m²") == 86_960_000
     assert parse_price("115.000.000 đ/m²") == 115_000_000
@@ -77,4 +87,9 @@ if __name__ == "__main__":
     assert parse_area("46") is None                    # thiếu đơn vị
     assert parse_area("abc m²") is None                # phần số không hợp lệ
     assert parse_area(None) is None                    # ô trống
+
+    # filter_area_outliers
+    area_df = pd.DataFrame({"area_m2": [2, 10, 46, 1000, 111411]})
+    result = filter_area_outliers(area_df)
+    assert sorted(result["area_m2"]) == [10, 46, 1000]
     print("All tests passed!")
