@@ -168,4 +168,24 @@ if __name__ == "__main__":
     assert parse_count("8", max_value=11) == 8        # trong giới hạn
     assert parse_count("") is None                    # chuỗi rỗng
     assert parse_count(None) is None
+
+    # transform (end-to-end trên dữ liệu nhỏ)
+    raw_df = pd.DataFrame({
+        "Ngày":            ["2020-08-05"] * 4,
+        "Địa chỉ":         ["A", "A", "B", None],
+        "Quận":            ["Quận Ba Đình"] * 4,
+        "Huyện":           ["Phường Kim Mã"] * 4,
+        "Loại hình nhà ở": ["Nhà ngõ, hẻm"] * 4,
+        "Giấy tờ pháp lý": [None, None, "Đã có sổ", "Đã có sổ"],
+        "Số tầng":         ["4"] * 4,
+        "Số phòng ngủ":    ["3 phòng"] * 4,
+        "Diện tích":       ["46 m²"] * 4,
+        "Giá/m2":          ["86,96 triệu/m²", "86,96 triệu/m²", "1 đ/m²", "86,96 triệu/m²"],
+    })
+    out = transform(raw_df)
+    assert len(out) == 1
+    row = out.iloc[0]
+    assert row["price_vnd_m2"] == 86_960_000
+    assert row["area_m2"] == 46.0
+    assert row["legal_status"] == "Không rõ"
     print("All tests passed!")
