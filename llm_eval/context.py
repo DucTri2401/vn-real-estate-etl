@@ -1,4 +1,4 @@
-"""Giá tham khảo theo quận và loại nhà, tính từ các tin NGOÀI tập dev và test."""
+"""Giá và diện tích tham khảo theo quận và loại nhà, tính từ các tin NGOÀI tập dev và test."""
 import pandas as pd
 
 from llm_eval.build_testset import OUT_DIR, RAW_PATH, prepare
@@ -13,15 +13,20 @@ def load_listings():
     return listings.set_index("row_id")
 
 
-def build_price_context(sample_ids):
-    """Trả về bảng p10, trung vị, p90 (triệu/m²) và số tin của từng nhóm quận + loại nhà."""
+def build_context(sample_ids):
+    """Bảng tham khảo của từng nhóm quận + loại nhà: giá (triệu/m²), diện tích (m²), số tin."""
     raw = pd.read_csv(RAW_PATH)
     raw.index.name = "row_id"
     others = prepare(raw).drop(index=sample_ids, errors="ignore")
-    price = (others["price_vnd_m2"] / 1e6).groupby([others[c] for c in GROUP])
+    keys = [others[c] for c in GROUP]
+    price = (others["price_vnd_m2"] / 1e6).groupby(keys)
+    area = others["area_m2"].groupby(keys)
     return pd.DataFrame({
         "p10": price.quantile(0.10),
         "median": price.median(),
         "p90": price.quantile(0.90),
         "n": price.count(),
+        "area_p1": area.quantile(0.01),
+        "area_median": area.median(),
+        "area_p99": area.quantile(0.99),
     }).round(1)

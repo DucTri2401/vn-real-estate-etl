@@ -3,6 +3,7 @@
     python -m llm_eval.label_tool dev       # 30 tin, làm trước để chốt quy tắc
     python -m llm_eval.label_tool test      # 200 tin
     python -m llm_eval.label_tool relabel   # gán lại 30 tin test sau vài ngày
+    python -m llm_eval.label_tool dev 31342 # sửa riêng một tin theo mã
 """
 import sys
 import time
@@ -11,7 +12,7 @@ from datetime import datetime
 import pandas as pd
 
 from llm_eval.build_testset import OUT_DIR, SEED, parse_length
-from llm_eval.context import GROUP, build_price_context, load_listings
+from llm_eval.context import GROUP, build_context, load_listings
 from src.transform import parse_area
 
 # Phím: (nhãn, lý do). Nhãn trống nghĩa là không chắc.
@@ -59,11 +60,15 @@ def show(row, context):
         print(f"Dài × Rộng   : {length:g} × {width:g} = {length * width:.1f} m²")
     print(f"Giá/m²       : {row['Giá/m2']}  (= {format_money(price)}/m²)")
     print(f"TỔNG GIÁ     : {format_money(price * area)}")
+    if length and width:
+        print(f"Giá/m² nếu diện tích = Dài × Rộng: {format_money(price * area / (length * width))}")
     key = tuple(row[c] for c in GROUP)
     if key in context.index:
         c = context.loc[key]
-        print(f"Tham khảo    : cùng quận + loại nhà, {c['n']:.0f} tin: "
-              f"p10 {c['p10']:g} | trung vị {c['median']:g} | p90 {c['p90']:g} triệu/m²")
+        print(f"Tham khảo    : cùng quận + loại nhà, {c['n']:.0f} tin")
+        print(f"  Giá/m²     : p10 {c['p10']:g} | trung vị {c['median']:g} | p90 {c['p90']:g} triệu/m²")
+        print(f"  Diện tích  : p1 {c['area_p1']:g} | trung vị {c['area_median']:g} | "
+              f"p99 {c['area_p99']:g} m²")
 
 
 def load_labels(path):
@@ -84,7 +89,7 @@ def pick_rows(mode, listings):
 
 
 def main():
-    mode = sys.argv[1] if len(sys.argv) == 2 else ""
+    mode = sys.argv[1] if len(sys.argv) in (2, 3) else ""
     if mode not in ("dev", "test", "relabel"):
         sys.exit(__doc__)
 
@@ -92,10 +97,15 @@ def main():
     rows = pick_rows(mode, listings)
     path = OUT_DIR / f"labels_{mode}.csv"
     labels = load_labels(path)
-    context = build_price_context(listings.index)
-
     ids = list(rows.index)
-    pos = next((i for i, row_id in enumerate(ids) if row_id not in labels), len(ids))
+    if len(sys.argv) == 3:  # chỉ sửa một tin
+        ids = [i for i in ids if str(i) == sys.argv[2]]
+        if not ids:
+            sys.exit(f"Không có mã {sys.argv[2]} trong tập {mode}")
+        print("Nhãn hiện tại:", labels.get(ids[0], "(chưa có)"))
+    context = build_context(listings.index)
+
+    pos = 0 if len(sys.argv) == 3 else next((i for i, row_id in enumerate(ids) if row_id not in labels), len(ids))
     while pos < len(ids):
         row_id = ids[pos]
         print(f"\n{'=' * 78}\n[{mode}] Tin {pos + 1}/{len(ids)}   mã {row_id}\n")
@@ -124,7 +134,7 @@ def main():
         save_labels(labels, path)
         pos += 1
 
-    print(f"\nĐã gán {len(labels)}/{len(ids)} tin, lưu tại {path}")
+    print(f"\nĐã gán {len(labels)}/{len(rows)} tin, lưu tại {path}")
 
 
 if __name__ == "__main__":
