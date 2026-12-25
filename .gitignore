@@ -183,3 +183,5 @@ cython_debug/
 # Data files (download from Kaggle, see README)
 data/raw/*.csv
 data/clean/*.csv
+
+llm_eval/cache/
