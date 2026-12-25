@@ -1,0 +1,231 @@
+﻿row_id,split,Ngày,Địa chỉ,Quận,Huyện,Loại hình nhà ở,Giấy tờ pháp lý,Số tầng,Số phòng ngủ,Diện tích,Dài,Rộng,Giá/m2
+72289,test,2020-06-15,"Dự án Westpoint - Nam đường 32, Hoài Đức, Hà Nội, Thị trấn Trạm Trôi, Huyện Hoài Đức, Hà Nội",Huyện Hoài Đức,Thị trấn Trạm Trôi,"Nhà mặt phố, mặt tiền",Giấy tờ khác,4,3 phòng,72 m²,12 m,6 m,"90,28 triệu/m²"
+5416,dev,2020-08-02,"Đường Hàng Bạc, Phường Hàng Bạc, Quận Hoàn Kiếm, Hà Nội",Quận Hoàn Kiếm,Phường Hàng Bạc,"Nhà ngõ, hẻm",Đã có sổ,,3 phòng,25.5 m²,,,320 triệu/m²
+7173,test,2020-08-01,"Đường Trần Thủ Độ, Xã Tứ Hiệp, Huyện Thanh Trì, Hà Nội",Huyện Thanh Trì,Xã Tứ Hiệp,Nhà phố liền kề,Đã có sổ,4,4 phòng,60 m²,,,"1,58 triệu/m²"
+73367,test,2020-06-13,"Đường Tôn Thất Tùng, Phường Khương Thượng, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Khương Thượng,"Nhà ngõ, hẻm",Đã có sổ,5,3 phòng,35 m²,,,"97,14 triệu/m²"
+53994,test,2020-06-29,"Đường Nguyễn Chánh, Phường Trung Hoà, Quận Cầu Giấy, Hà Nội",Quận Cầu Giấy,Phường Trung Hoà,Nhà phố liền kề,Đã có sổ,,3 phòng,141 m²,,,258.865 đ/m²
+42933,test,2020-07-08,"Đường Kim Ngưu, Phường Minh Khai, Quận Hai Bà Trưng, Hà Nội",Quận Hai Bà Trưng,Phường Minh Khai,"Nhà ngõ, hẻm",,,4 phòng,35 m²,,,"82,86 triệu/m²"
+25891,dev,2020-07-21,"Đường Hữu Hưng, Phường Tây Mỗ, Quận Nam Từ Liêm, Hà Nội",Quận Nam Từ Liêm,Phường Tây Mỗ,"Nhà ngõ, hẻm",Đã có sổ,4,4 phòng,35 m²,,3.5 m,72.857 đ/m²
+3975,test,2020-08-03,"Trương Định, Phường Tân Mai, Quận Hoàng Mai, Hà Nội",Quận Hoàng Mai,Phường Tân Mai,"Nhà ngõ, hẻm",Đã có sổ,4,4 phòng,45 m²,,,80 triệu/m²
+45906,test,2020-07-06,"Đường Định Công Hạ, Phường Định Công, Quận Hoàng Mai, Hà Nội",Quận Hoàng Mai,Phường Định Công,"Nhà ngõ, hẻm",,,4 phòng,46 m²,,,"59,78 triệu/m²"
+22536,test,2020-07-23,"Đường Nguyễn Đức Cảnh, Phường Hoàng Văn Thụ, Quận Hoàng Mai, Hà Nội",Quận Hoàng Mai,Phường Hoàng Văn Thụ,"Nhà ngõ, hẻm",Đã có sổ,4,5 phòng,44 m²,4 m,4 m,"101,14 triệu/m²"
+70969,test,2020-06-16,"Đường Huỳnh Thúc Kháng, Phường Láng Hạ, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Láng Hạ,"Nhà mặt phố, mặt tiền",Đã có sổ,5,2 phòng,40 m²,11 m,3 m,"262,5 triệu/m²"
+10541,test,2020-07-30,"Đường Tây Sơn, Phường Ngã Tư Sở, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Ngã Tư Sở,"Nhà mặt phố, mặt tiền",Đã có sổ,,5 phòng,48 m²,,,"6,25 triệu/m²"
+13981,test,2020-07-28,"nguyên hồng, Phường Nam Đồng, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Nam Đồng,"Nhà ngõ, hẻm",Đã có sổ,5,4 phòng,48 m²,,4 m,"235,42 triệu/m²"
+650,test,2020-08-04,"123Q, Đường La Nội, Phường Dương Nội, Quận Hà Đông, Hà Nội",Quận Hà Đông,Phường Dương Nội,"Nhà ngõ, hẻm",,,3 phòng,32 m²,,,"70,31 triệu/m²"
+80962,dev,2020-06-07,"Đường Phú Đô, Phường Phú Đô, Quận Nam Từ Liêm, Hà Nội",Quận Nam Từ Liêm,Phường Phú Đô,"Nhà ngõ, hẻm",Đã có sổ,5,3 phòng,32 m²,9 m,3 m,"112,5 triệu/m²"
+2497,test,2020-08-04,"Đường Đội Cấn, Phường Đội Cấn, Quận Ba Đình, Hà Nội",Quận Ba Đình,Phường Đội Cấn,"Nhà ngõ, hẻm",,,3 phòng,24 m²,23 m,4.5 m,100 triệu/m²
+20087,dev,2020-07-24,Đường Dốc Thọ Lão,Quận Hai Bà Trưng,Phường Đồng Nhân,"Nhà ngõ, hẻm",Đã có sổ,4,5 phòng,42 m²,1025 m,420 m,"154,76 triệu/m²"
+45557,test,2020-07-06,"Đường Láng Hạ, Phường Láng Hạ, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Láng Hạ,"Nhà ngõ, hẻm",Đã có sổ,5,4 phòng,3 m²,9 m,4.5 m,"1,033333333 tỷ/m²"
+28849,dev,2020-07-18,"Đường Phan Đình Giót, Phường La Khê, Quận Hà Đông, Hà Nội",Quận Hà Đông,Phường La Khê,"Nhà mặt phố, mặt tiền",,,4 phòng,70 m²,,,"88,57 triệu/m²"
+77099,test,2020-06-10,"Đường Đức Giang, Phường Đức Giang, Quận Long Biên, Hà Nội",Quận Long Biên,Phường Đức Giang,"Nhà ngõ, hẻm",,1,3 phòng,52 m²,,5 m,"38,46 triệu/m²"
+40944,test,2020-07-09,"Đường Bạch Mai, Phường Cầu Dền, Quận Hai Bà Trưng, Hà Nội",Quận Hai Bà Trưng,Phường Cầu Dền,"Nhà ngõ, hẻm",,,3 phòng,92 m²,,,"260,87 triệu/m²"
+15564,test,2020-07-27,"Đường Nguyễn Trãi, Phường Khương Đình, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Khương Đình,"Nhà ngõ, hẻm",Đã có sổ,5,3 phòng,35 m²,,,"85,43 triệu/m²"
+39383,test,2020-07-10,"Đường Lê Đức Thọ, Phường Mỹ Đình 2, Quận Nam Từ Liêm, Hà Nội",Quận Nam Từ Liêm,Phường Mỹ Đình 2,"Nhà ngõ, hẻm",,,3 phòng,50 m²,,,70 triệu/m²
+3112,test,2020-08-03,"Đường Minh Khai, Phường Vĩnh Tuy, Quận Hai Bà Trưng, Hà Nội",Quận Hai Bà Trưng,Phường Vĩnh Tuy,"Nhà ngõ, hẻm",,,2 phòng,47 m²,,,"114,89 triệu/m²"
+26257,dev,2020-07-20,"Đường Kim Mã, Phường Ngọc Khánh, Quận Ba Đình, Hà Nội",Quận Ba Đình,Phường Ngọc Khánh,"Nhà ngõ, hẻm",Đã có sổ,6,6 phòng,58 m²,,5 m,250 triệu/m²
+48779,test,2020-07-03,"Đường 19/5, Phường Văn Quán, Quận Hà Đông, Hà Nội",Quận Hà Đông,Phường Văn Quán,"Nhà ngõ, hẻm",Đã có sổ,,4 phòng,40 m²,10 m,4 m,101.250 đ/m²
+70989,dev,2020-06-16,"45, Đường Bùi Xương Trạch, Phường Khương Đình, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Khương Đình,"Nhà ngõ, hẻm",Đã có sổ,,4 phòng,48 m²,10 m,497 m,"76,04 triệu/m²"
+39960,test,2020-07-10,"Đường Linh Lang, Phường Liễu Giai, Quận Ba Đình, Hà Nội",Quận Ba Đình,Phường Liễu Giai,"Nhà ngõ, hẻm",,,nhiều hơn 10 phòng,56 m²,,,"244,64 triệu/m²"
+53604,test,2020-06-29,"Đường Tây Sơn, Phường Quang Trung, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Quang Trung,"Nhà ngõ, hẻm",,5,4 phòng,35 m²,,,"255,71 triệu/m²"
+78093,dev,2020-06-09,"Đường Bạch Mai, Phường Bạch Mai, Quận Hai Bà Trưng, Hà Nội",Quận Hai Bà Trưng,Phường Bạch Mai,"Nhà ngõ, hẻm",Đã có sổ,3,2 phòng,9 m²,,4 m,"104,44 triệu/m²"
+38215,test,2020-07-11,"Đường Đào Tấn, Phường Cống Vị, Quận Ba Đình, Hà Nội",Quận Ba Đình,Phường Cống Vị,"Nhà ngõ, hẻm",Đã có sổ,,3 phòng,40 m²,,,70 triệu/m²
+34002,test,2020-07-15,"Đường Hoàng Quốc Việt, Phường Nghĩa Đô, Quận Cầu Giấy, Hà Nội",Quận Cầu Giấy,Phường Nghĩa Đô,"Nhà mặt phố, mặt tiền",,,3 phòng,59 m²,,,"3,898305084 tỷ/m²"
+35382,test,2020-07-14,"Đường Vạn Phúc, Phường Liễu Giai, Quận Ba Đình, Hà Nội",Quận Ba Đình,Phường Liễu Giai,Nhà phố liền kề,Đã có sổ,7,8 phòng,45 m²,,,"355,56 triệu/m²"
+20127,test,2020-07-24,"Đường Khâm Thiên, Phường Hàng Bột, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Hàng Bột,"Nhà ngõ, hẻm",Đã có sổ,2,2 phòng,24 m²,6 m,3 m,"6,833333333 tỷ/m²"
+55976,test,2020-06-27,"Đường Đại lộ Thăng Long, Xã Phú Cát, Huyện Quốc Oai, Hà Nội",Huyện Quốc Oai,Xã Phú Cát,Nhà biệt thự,Đã có sổ,,,2400 m²,,,"6,67 triệu/m²"
+66761,test,2020-06-18,"Đường Bồ Đề, Phường Bồ Đề, Quận Long Biên, Hà Nội",Quận Long Biên,Phường Bồ Đề,"Nhà ngõ, hẻm",,,4 phòng,37 m²,10 m,37 m,"72,97 triệu/m²"
+56578,test,2020-06-26,"Đường Yên Lãng, Phường Láng Hạ, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Láng Hạ,"Nhà mặt phố, mặt tiền",Đã có sổ,6,6 phòng,53 m²,,5 m,"415,09 triệu/m²"
+78419,test,2020-06-09,"Đường Dương Văn Bé, Phường Minh Khai, Quận Hai Bà Trưng, Hà Nội",Quận Hai Bà Trưng,Phường Minh Khai,"Nhà ngõ, hẻm",Đã có sổ,,3 phòng,60 m²,6 m,10 m,"238,33 triệu/m²"
+7389,test,2020-08-01,"Đường Phùng Hưng, Phường Nguyễn Trãi, Quận Hà Đông, Hà Nội",Quận Hà Đông,Phường Nguyễn Trãi,"Nhà mặt phố, mặt tiền",,,nhiều hơn 10 phòng,2400 m²,,,"18,75 triệu/m²"
+22430,test,2020-07-23,"Đường Triều Khúc, Phường Thanh Xuân Nam, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Thanh Xuân Nam,"Nhà mặt phố, mặt tiền",Đã có sổ,4,2 phòng,40 m²,3.5 m,3.5 m,"82,5 triệu/m²"
+52476,test,2020-06-30,"Đường Hoàng Cầu, Phường Ô Chợ Dừa, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Ô Chợ Dừa,"Nhà ngõ, hẻm",,,10 phòng,62 m²,,6 m,"240,32 triệu/m²"
+70863,test,2020-06-16,"Đường Trần Phú, Phường Văn Quán, Quận Hà Đông, Hà Nội",Quận Hà Đông,Phường Văn Quán,"Nhà ngõ, hẻm",Đã có sổ,4,3 phòng,37 m²,,4 m,"70,27 triệu/m²"
+44197,test,2020-07-07,"72, Đường Nguyễn Trãi, Phường Thượng Đình, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Thượng Đình,"Nhà ngõ, hẻm",Đã có sổ,5,3 phòng,33 m²,15 m,15 m,"106,06 triệu/m²"
+49052,test,2020-07-03,"16b, Đường Nguyễn Trãi, Phường Thượng Đình, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Thượng Đình,"Nhà ngõ, hẻm",Giấy tờ khác,5,3 phòng,9 m²,3 m,3 m,"76,67 triệu/m²"
+58719,test,2020-06-25,"Nhà thờ, Phường Hàng Trống, Quận Hoàn Kiếm, Hà Nội",Quận Hoàn Kiếm,Phường Hàng Trống,"Nhà mặt phố, mặt tiền",Đã có sổ,,1 phòng,27 m²,,,"907,41 triệu/m²"
+12012,test,2020-07-29,"Đường Phạm Tuấn Tài, Phường Nghĩa Đô, Quận Cầu Giấy, Hà Nội",Quận Cầu Giấy,Phường Nghĩa Đô,"Nhà ngõ, hẻm",,,8 phòng,75 m²,,,"226,67 triệu/m²"
+50512,test,2020-07-02,"phúc lợi, Phường Phúc Lợi, Quận Long Biên, Hà Nội",Quận Long Biên,Phường Phúc Lợi,"Nhà ngõ, hẻm",Đã có sổ,4,3 phòng,35 m²,7 m,5 m,"64,29 triệu/m²"
+20274,test,2020-07-24,"Đường Phan Huy Ích, Phường Nguyễn Trung Trực, Quận Ba Đình, Hà Nội",Quận Ba Đình,Phường Nguyễn Trung Trực,"Nhà ngõ, hẻm",Đã có sổ,,4 phòng,40 m²,,,400 triệu/m²
+18332,test,2020-07-25,"Đường Định Công Thượng, Phường Định Công, Quận Hoàng Mai, Hà Nội",Quận Hoàng Mai,Phường Định Công,"Nhà ngõ, hẻm",Đã có sổ,4,4 phòng,40 m²,,,70 triệu/m²
+29532,test,2020-07-17,"Đường Quốc lộ 21B, Phường Phú Lãm, Quận Hà Đông, Hà Nội",Quận Hà Đông,Phường Phú Lãm,"Nhà mặt phố, mặt tiền",Đã có sổ,4,3 phòng,3 m²,9 m,35 m,"583,33 triệu/m²"
+55545,test,2020-06-27,"Đường Nguyễn Khuyến, Phường Văn Quán, Quận Hà Đông, Hà Nội",Quận Hà Đông,Phường Văn Quán,"Nhà ngõ, hẻm",Đã có sổ,,5 phòng,38 m²,,,"102,63 triệu/m²"
+47117,test,2020-07-04,"Đường Láng Hạ, Phường Thành Công, Quận Ba Đình, Hà Nội",Quận Ba Đình,Phường Thành Công,"Nhà ngõ, hẻm",Đã có sổ,,10 phòng,72 m²,18 m,4 m,"284,72 triệu/m²"
+32244,dev,2020-07-16,"Đường Thái Hà, Phường Láng Hạ, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Láng Hạ,"Nhà ngõ, hẻm",Đã có sổ,6,6 phòng,35 m²,,3.61 m,"245,71 triệu/m²"
+6939,test,2020-08-01,"Đường Ngọc Thụy, Phường Ngọc Thụy, Quận Long Biên, Hà Nội",Quận Long Biên,Phường Ngọc Thụy,Nhà biệt thự,Đã có sổ,,6 phòng,1250 m²,,,80 triệu/m²
+41829,test,2020-07-09,"42, Đường Phan Bội Châu, Phường Cửa Nam, Quận Hoàn Kiếm, Hà Nội",Quận Hoàn Kiếm,Phường Cửa Nam,"Nhà ngõ, hẻm",,,3 phòng,19 m²,5 m,4 m,"226,32 triệu/m²"
+14503,test,2020-07-28,"266, Đường Bồ Đề, Phường Bồ Đề, Quận Long Biên, Hà Nội",Quận Long Biên,Phường Bồ Đề,"Nhà mặt phố, mặt tiền",Đã có sổ,5,4 phòng,42 m²,,4.2 m,"928,57 triệu/m²"
+2597,test,2020-08-04,"Đường Hoàng Mai, Phường Hoàng Văn Thụ, Quận Hoàng Mai, Hà Nội",Quận Hoàng Mai,Phường Hoàng Văn Thụ,"Nhà ngõ, hẻm",Đã có sổ,4,4 phòng,36 m²,,4 m,"72,22 triệu/m²"
+29333,test,2020-07-18,"Đường Trường Chinh, Phường Khương Mai, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Khương Mai,"Nhà ngõ, hẻm",Đã có sổ,7,6 phòng,69 m²,,,"239,13 triệu/m²"
+44937,test,2020-07-06,"Đường Cổ Nhuế, Phường Cổ Nhuế 2, Quận Bắc Từ Liêm, Hà Nội",Quận Bắc Từ Liêm,Phường Cổ Nhuế 2,"Nhà ngõ, hẻm",Đã có sổ,4,4 phòng,76 m²,,5 m,"438,82 triệu/m²"
+53116,test,2020-06-30,"Đường Đội Cấn, Phường Đội Cấn, Quận Ba Đình, Hà Nội",Quận Ba Đình,Phường Đội Cấn,"Nhà ngõ, hẻm",Đã có sổ,5,3 phòng,440 m²,,4.5 m,"8,64 triệu/m²"
+69675,dev,2020-06-17,"Đường Thụy Khuê, Phường Thụy Khuê, Quận Tây Hồ, Hà Nội",Quận Tây Hồ,Phường Thụy Khuê,"Nhà ngõ, hẻm",Đã có sổ,5,3 phòng,40 m²,9 m,4 m,"1,125 tỷ/m²"
+51097,test,2020-07-01,"Đường Nam Đồng, Phường Nam Đồng, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Nam Đồng,"Nhà mặt phố, mặt tiền",,,8 phòng,172 m²,,,"136,63 triệu/m²"
+14386,test,2020-07-28,"Đường Nguyễn Chí Thanh, Phường Láng Thượng, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Láng Thượng,"Nhà ngõ, hẻm",Đã có sổ,,4 phòng,85 m²,14 m,6 m,"69,41 triệu/m²"
+77785,test,2020-06-09,"Đường Hồ Tùng Mậu, Phường Mai Dịch, Quận Cầu Giấy, Hà Nội",Quận Cầu Giấy,Phường Mai Dịch,"Nhà mặt phố, mặt tiền",Đã có sổ,,3 phòng,32 m²,,,100.000 đ/m²
+80821,test,2020-06-07,"Đường Vũ Ngọc Phan, Phường Láng Hạ, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Láng Hạ,"Nhà ngõ, hẻm",,4,3 phòng,50 m²,10 m,5 m,260 triệu/m²
+8025,test,2020-07-31,"Đường Lê Quang Đạo, Phường Phú Đô, Quận Nam Từ Liêm, Hà Nội",Quận Nam Từ Liêm,Phường Phú Đô,"Nhà ngõ, hẻm",Đã có sổ,5,3 phòng,30 m²,10 m,,"1,133333333 tỷ/m²"
+14903,test,2020-07-28,"linh đàm, Phường Hoàng Liệt, Quận Hoàng Mai, Hà Nội",Quận Hoàng Mai,Phường Hoàng Liệt,"Nhà ngõ, hẻm",,,4 phòng,43 m²,,,"58,14 triệu/m²"
+62920,dev,2020-06-22,"Đường Huỳnh Thúc Kháng, Phường Láng Hạ, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Láng Hạ,"Nhà ngõ, hẻm",Đã có sổ,7,6 phòng,40 m²,8 m,5 m,"327,5 triệu/m²"
+54323,test,2020-06-29,"Đường Tố Hữu, Phường La Khê, Hà Đông, Hà Nội, Phường La Khê, Quận Hà Đông, Hà Nội",Quận Hà Đông,Phường La Khê,"Nhà mặt phố, mặt tiền",Đã có sổ,,nhiều hơn 10 phòng,1378 m²,,,"23,22 triệu/m²"
+61510,test,2020-06-23,"trần đại nghĩa, Phường Trương Định, Quận Hai Bà Trưng, Hà Nội",Quận Hai Bà Trưng,Phường Trương Định,"Nhà ngõ, hẻm",Đã có sổ,,5 phòng,500 m²,,,"8,96 triệu/m²"
+22533,test,2020-07-23,"Đường Tràng Tiền, Phường Tràng Tiền, Quận Hoàn Kiếm, Hà Nội",Quận Hoàn Kiếm,Phường Tràng Tiền,"Nhà mặt phố, mặt tiền",,,3 phòng,145 m²,,6 m,"1,586206896 tỷ/m²"
+23853,test,2020-07-22,"Đường Đỗ Quang, Phường Trung Hoà, Quận Cầu Giấy, Hà Nội",Quận Cầu Giấy,Phường Trung Hoà,"Nhà ngõ, hẻm",Đã có sổ,,7 phòng,50 m²,,,256 triệu/m²
+27769,test,2020-07-19,"20, Đường Mỹ Đình, Phường Mỹ Đình 2, Quận Nam Từ Liêm, Hà Nội",Quận Nam Từ Liêm,Phường Mỹ Đình 2,"Nhà ngõ, hẻm",Đã có sổ,,5 phòng,30 m²,82 m,3 m,"73,33 triệu/m²"
+34959,test,2020-07-14,"Đường Thái Hà, Phường Ô Chợ Dừa, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Ô Chợ Dừa,"Nhà mặt phố, mặt tiền",Đã có sổ,4,4 phòng,40 m²,5 m,,300 triệu/m²
+4562,dev,2020-08-03,"Đường Bạch Mai, Phường Bạch Mai, Quận Hai Bà Trưng, Hà Nội",Quận Hai Bà Trưng,Phường Bạch Mai,"Nhà mặt phố, mặt tiền",Đã có sổ,,2 phòng,1 m²,1 m,1 m,"2,28 tỷ/m²"
+37740,test,2020-07-12,"Đường Phương Canh, Phường Xuân Phương, Quận Nam Từ Liêm, Hà Nội",Quận Nam Từ Liêm,Phường Xuân Phương,"Nhà ngõ, hẻm",Đã có sổ,,4 phòng,34 m²,10 m,34 m,"86,76 triệu/m²"
+58576,test,2020-06-25,"Đường Hoàng Hoa Thám, Phường Liễu Giai, Quận Ba Đình, Hà Nội",Quận Ba Đình,Phường Liễu Giai,"Nhà ngõ, hẻm",Đã có sổ,4,2 phòng,20 m²,,3.6 m,"87,5 triệu/m²"
+8494,test,2020-07-31,"15, Đường Trường Chinh, Phường Khương Thượng, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Khương Thượng,"Nhà ngõ, hẻm",,,4 phòng,45 m²,23 m,4.5 m,"84,44 triệu/m²"
+75007,test,2020-06-12,"Đường Lương Ngọc Quyến, Phường Hàng Buồm, Quận Hoàn Kiếm, Hà Nội",Quận Hoàn Kiếm,Phường Hàng Buồm,"Nhà ngõ, hẻm",Đã có sổ,,8 phòng,60 m²,,,"433,33 triệu/m²"
+78673,test,2020-06-09,"phố thạch cầu, Phường Long Biên, Quận Long Biên, Hà Nội",Quận Long Biên,Phường Long Biên,"Nhà mặt phố, mặt tiền",Đã có sổ,,4 phòng,41 m²,15 m,31 m,67.073 đ/m²
+42850,test,2020-07-08,"Đường Phố Huế, Phường Ngô Thì Nhậm, Quận Hai Bà Trưng, Hà Nội",Quận Hai Bà Trưng,Phường Ngô Thì Nhậm,"Nhà ngõ, hẻm",Đã có sổ,5,3 phòng,30 m²,,,"466,67 triệu/m²"
+49318,dev,2020-07-03,"Hoàng Quốc Việt, Phường Nghĩa Đô, Quận Cầu Giấy, Hà Nội",Quận Cầu Giấy,Phường Nghĩa Đô,"Nhà ngõ, hẻm",Đã có sổ,5,3 phòng,33 m²,,7.2 m,86.363 đ/m²
+61859,test,2020-06-23,"Đường Huỳnh Thúc Kháng, Phường Láng Hạ, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Láng Hạ,"Nhà ngõ, hẻm",Đã có sổ,,5 phòng,41 m²,,,"317,07 triệu/m²"
+12782,dev,2020-07-29,"Đường Văn Cao, Phường Liễu Giai, Quận Ba Đình, Hà Nội",Quận Ba Đình,Phường Liễu Giai,"Nhà ngõ, hẻm",,,6 phòng,50 m²,,,"173,6 triệu/m²"
+16199,test,2020-07-27,"Đường Tạ Hiện||177, Phường Hàng Buồm, Quận Hoàn Kiếm, Hà Nội",Quận Hoàn Kiếm,Phường Hàng Buồm,"Nhà ngõ, hẻm",Đã có sổ,3,2 phòng,32 m²,5 m,7 m,250 triệu/m²
+51333,test,2020-07-01,"Đường Yên Hòa, Phường Yên Hoà, Quận Cầu Giấy, Hà Nội",Quận Cầu Giấy,Phường Yên Hoà,"Nhà mặt phố, mặt tiền",,,10 phòng,46 m²,6 m,7 m,"141,3 triệu/m²"
+42124,test,2020-07-08,"Đường Bùi Xương Trạch, Phường Khương Đình, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Khương Đình,"Nhà mặt phố, mặt tiền",,,5 phòng,35 m²,,,"8,571428571 tỷ/m²"
+17271,test,2020-07-26,Đường Doãn Kế Thiện,Quận Cầu Giấy,Phường Mai Dịch,"Nhà mặt phố, mặt tiền",,,5 phòng,58 m²,145 m,4 m,"129,31 triệu/m²"
+45939,test,2020-07-06,"Đường Yên Hòa, Phường Yên Hoà, Quận Cầu Giấy, Hà Nội",Quận Cầu Giấy,Phường Yên Hoà,"Nhà ngõ, hẻm",,,5 phòng,50 m²,,,108 triệu/m²
+5835,test,2020-08-02,"Đường Khương Trung, Phường Khương Trung, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Khương Trung,"Nhà ngõ, hẻm",Đã có sổ,3,2 phòng,8 m²,,3.1 m,"131,38 triệu/m²"
+67814,test,2020-06-18,"Đường Mễ Trì Thượng, Phường Mễ Trì, Quận Nam Từ Liêm, Hà Nội",Quận Nam Từ Liêm,Phường Mễ Trì,"Nhà ngõ, hẻm",Đã có sổ,,4 phòng,4 m²,,,925 triệu/m²
+19204,test,2020-07-24,"Đường Đội Cấn, Phường Đội Cấn, Quận Ba Đình, Hà Nội",Quận Ba Đình,Phường Đội Cấn,"Nhà ngõ, hẻm",Đã có sổ,8,7 phòng,64 m²,11 m,6 m,"257,81 triệu/m²"
+44260,test,2020-07-07,"đội 2, Làng Chài Thôn Võng La Xã Võng La, Xã Võng La, Huyện Đông Anh, Hà Nội",Huyện Đông Anh,Xã Võng La,"Nhà mặt phố, mặt tiền",Đã có sổ,2,2 phòng,46 m²,65 m,74 m,"32,61 triệu/m²"
+10961,test,2020-07-30,"Đường Phú Đô, Phường Phú Đô, Quận Nam Từ Liêm, Hà Nội",Quận Nam Từ Liêm,Phường Phú Đô,"Nhà mặt phố, mặt tiền",Đã có sổ,,3 phòng,3 m²,10 m,3.5 m,850 triệu/m²
+46560,test,2020-07-06,"Đường Minh Khai, Phường Minh Khai, Quận Hai Bà Trưng, Hà Nội",Quận Hai Bà Trưng,Phường Minh Khai,"Nhà ngõ, hẻm",Đã có sổ,,2 phòng,55 m²,14 m,35 m,90 triệu/m²
+71044,dev,2020-06-16,"Đường Ngũ Nhạc, Phường Thanh Trì, Quận Hoàng Mai, Hà Nội",Quận Hoàng Mai,Phường Thanh Trì,"Nhà ngõ, hẻm",,,2 phòng,35 m²,,4.3 m,68.571 đ/m²
+42717,test,2020-07-08,"Đường Vĩnh Hưng, Phường Vĩnh Hưng, Quận Hoàng Mai, Hà Nội",Quận Hoàng Mai,Phường Vĩnh Hưng,"Nhà mặt phố, mặt tiền",Đã có sổ,,3 phòng,30 m²,,,"63,33 triệu/m²"
+11276,test,2020-07-30,Đường Trương Định,Quận Hoàng Mai,Phường Tân Mai,"Nhà ngõ, hẻm",Đã có sổ,5,3 phòng,36 m²,,,"101,39 triệu/m²"
+20268,test,2020-07-24,"Đường Bà Triệu, Phường Hà Cầu, Quận Hà Đông, Hà Nội",Quận Hà Đông,Phường Hà Cầu,"Nhà ngõ, hẻm",Đã có sổ,4,4 phòng,40 m²,10 m,4 m,70 triệu/m²
+55384,test,2020-06-27,"22 ngõ 2, Đường Đình Ngang, Phường Cửa Nam, Quận Hoàn Kiếm, Hà Nội",Quận Hoàn Kiếm,Phường Cửa Nam,"Nhà ngõ, hẻm",Đã có sổ,5,3 phòng,25 m²,,,150.000 đ/m²
+79680,test,2020-06-08,"Đường Khương Trung, Phường Khương Đình, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Khương Đình,"Nhà ngõ, hẻm",Đã có sổ,5,4 phòng,40 m²,,5 m,75.000 đ/m²
+78665,test,2020-06-09,"Đường Minh Khai||555, Phường Minh Khai, Quận Hai Bà Trưng, Hà Nội",Quận Hai Bà Trưng,Phường Minh Khai,"Nhà ngõ, hẻm",Đã có sổ,,2 phòng,8 m²,4 m,3 m,"137,5 triệu/m²"
+29662,test,2020-07-17,"Đường Tứ Hiệp, Xã Tứ Hiệp, Huyện Thanh Trì, Hà Nội",Huyện Thanh Trì,Xã Tứ Hiệp,"Nhà ngõ, hẻm",Đã có sổ,,4 phòng,40 m²,,,"587,5 triệu/m²"
+64014,test,2020-06-21,"Đường Kim Mã, Phường Kim Mã, Quận Ba Đình, Hà Nội",Quận Ba Đình,Phường Kim Mã,"Nhà ngõ, hẻm",Đã có sổ,,nhiều hơn 10 phòng,101 m²,,8 m,"242,57 triệu/m²"
+21591,test,2020-07-23,"Đường Liễu Giai, Phường Liễu Giai, Quận Ba Đình, Hà Nội",Quận Ba Đình,Phường Liễu Giai,"Nhà ngõ, hẻm",,,3 phòng,32 m²,,5 m,"231,25 triệu/m²"
+7507,test,2020-08-01,"Đường Phúc Đồng, Phường Phúc Đồng, Quận Long Biên, Hà Nội",Quận Long Biên,Phường Phúc Đồng,"Nhà ngõ, hẻm",Đã có sổ,,5 phòng,38 m²,10 m,37 m,"64,47 triệu/m²"
+38306,test,2020-07-11,"Đường Đội Cấn, Phường Đội Cấn, Quận Ba Đình, Hà Nội",Quận Ba Đình,Phường Đội Cấn,"Nhà ngõ, hẻm",Đã có sổ,5,3 phòng,39 m²,,4.85 m,"134,62 triệu/m²"
+71617,test,2020-06-15,"Đường Cổ Linh, Phường Long Biên, Quận Long Biên, Hà Nội",Quận Long Biên,Phường Long Biên,"Nhà ngõ, hẻm",,,4 phòng,32 m²,,4.3 m,250 triệu/m²
+67042,dev,2020-06-18,"Đường Xã Đàn, Phường Phương Liên, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Phương Liên,"Nhà mặt phố, mặt tiền",,,1 phòng,8 m²,,,150 triệu/m²
+59782,test,2020-06-24,"Đường Minh Khai, Phường Minh Khai, Quận Hai Bà Trưng, Hà Nội",Quận Hai Bà Trưng,Phường Minh Khai,"Nhà mặt phố, mặt tiền",,,3 phòng,35 m²,,,"157,14 triệu/m²"
+53138,test,2020-06-30,"Đường Tân Triều, Xã Tân Triều, Huyện Thanh Trì, Hà Nội",Huyện Thanh Trì,Xã Tân Triều,"Nhà mặt phố, mặt tiền",Đã có sổ,,4 phòng,100 m²,,,108 triệu/m²
+61677,test,2020-06-23,"Đường Xã Đàn, Phường Nam Đồng, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Nam Đồng,"Nhà ngõ, hẻm",,,4 phòng,422 m²,,,"10,9 triệu/m²"
+59190,test,2020-06-24,"Đường Minh Khai, Phường Bạch Mai, Quận Hai Bà Trưng, Hà Nội",Quận Hai Bà Trưng,Phường Bạch Mai,"Nhà ngõ, hẻm",Đã có sổ,4,4 phòng,4 m²,10 m,4 m,950 triệu/m²
+799,test,2020-08-04,"Đường Phạm Ngọc Thạch, Phường Nam Đồng, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Nam Đồng,"Nhà ngõ, hẻm",,,3 phòng,48 m²,,,"83,33 triệu/m²"
+17701,test,2020-07-25,"Đường Hạ Yên, Phường Yên Hoà, Quận Cầu Giấy, Hà Nội",Quận Cầu Giấy,Phường Yên Hoà,"Nhà ngõ, hẻm",Đã có sổ,5,4 phòng,51 m²,,,"911,76 triệu/m²"
+21137,test,2020-07-23,"Đường Nguyễn Trãi, Phường Thanh Xuân Trung, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Thanh Xuân Trung,"Nhà ngõ, hẻm",,,5 phòng,45 m²,,,80.000 đ/m²
+28071,test,2020-07-19,"Đường Cổ Linh, Phường Long Biên, Quận Long Biên, Hà Nội",Quận Long Biên,Phường Long Biên,"Nhà mặt phố, mặt tiền",Đã có sổ,,5 phòng,42 m²,,5 m,"152,38 triệu/m²"
+71204,test,2020-06-15,"Đường Phạm Văn Đồng, Phường Xuân Đỉnh, Quận Bắc Từ Liêm, Hà Nội",Quận Bắc Từ Liêm,Phường Xuân Đỉnh,"Nhà ngõ, hẻm",Đã có sổ,5,3 phòng,39 m²,,3 m,"87,18 triệu/m²"
+31799,test,2020-07-16,"Đường Phan Đình Giót, Phường La Khê, Quận Hà Đông, Hà Nội",Quận Hà Đông,Phường La Khê,"Nhà ngõ, hẻm",Đã có sổ,,3 phòng,30 m²,9 m,3 m,"666,67 triệu/m²"
+39792,test,2020-07-10,"Đường Nguyễn Chính, Phường Tân Mai, Quận Hoàng Mai, Hà Nội",Quận Hoàng Mai,Phường Tân Mai,"Nhà ngõ, hẻm",,,3 phòng,3235 m²,,,803.709 đ/m²
+71550,dev,2020-06-15,"Đường Kim Mã, Phường Kim Mã, Quận Ba Đình, Hà Nội",Quận Ba Đình,Phường Kim Mã,"Nhà mặt phố, mặt tiền",Đã có sổ,4,4 phòng,68 m²,13 m,5 m,"426,47 triệu/m²"
+36877,dev,2020-07-13,"Đường Bạch Đằng, Phường Bạch Đằng, Quận Hai Bà Trưng, Hà Nội",Quận Hai Bà Trưng,Phường Bạch Đằng,"Nhà ngõ, hẻm",Đã có sổ,4,4 phòng,62 m²,,,"75,81 triệu/m²"
+63956,test,2020-06-21,"Đường Ngô Thì Nhậm, Phường Quang Trung, Quận Hà Đông, Hà Nội",Quận Hà Đông,Phường Quang Trung,"Nhà mặt phố, mặt tiền",Đã có sổ,5,5 phòng,55 m²,,,118.181 đ/m²
+28218,dev,2020-07-19,"2, Đường Ngô Thì Nhậm, Phường Hà Cầu, Quận Hà Đông, Hà Nội",Quận Hà Đông,Phường Hà Cầu,Nhà phố liền kề,Đã có sổ,,4 phòng,48 m²,12 m,4 m,89.583 đ/m²
+18898,test,2020-07-25,"Đường Vạn Phúc, Phường Vạn Phúc, Quận Hà Đông, Hà Nội",Quận Hà Đông,Phường Vạn Phúc,"Nhà ngõ, hẻm",Đã có sổ,,2 phòng,40 m²,12 m,35 m,"47,5 triệu/m²"
+31342,dev,2020-07-16,"Đường Hoàng Mai, Phường Trương Định, Quận Hai Bà Trưng, Hà Nội",Quận Hai Bà Trưng,Phường Trương Định,"Nhà mặt phố, mặt tiền",,,3 phòng,20 m²,5 m,3 m,"57,5 triệu/m²"
+57372,dev,2020-06-26,"Đường Quan Nhân, Phường Nhân Chính, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Nhân Chính,"Nhà ngõ, hẻm",,,3 phòng,30 m²,,,140 triệu/m²
+23788,test,2020-07-22,"Đường Nguyễn Văn Trỗi, Phường Phương Liệt, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Phương Liệt,"Nhà ngõ, hẻm",Đã có sổ,4,4 phòng,50 m²,,,77 triệu/m²
+34633,test,2020-07-14,"Trung Phụng, Phường Ô Chợ Dừa, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Ô Chợ Dừa,"Nhà ngõ, hẻm",Đã có sổ,,3 phòng,23 m²,,,99.565 đ/m²
+24916,dev,2020-07-21,"Đường Quan Nhân, Phường Nhân Chính, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Nhân Chính,"Nhà ngõ, hẻm",Đã có sổ,5,4 phòng,40 m²,,,"10,5 triệu/m²"
+76496,test,2020-06-10,"Đường Lê Quang Đạo, Phường Mỹ Đình 1, Quận Nam Từ Liêm, Hà Nội",Quận Nam Từ Liêm,Phường Mỹ Đình 1,"Nhà ngõ, hẻm",Đã có sổ,4,4 phòng,3 m²,,35 m,"866,67 triệu/m²"
+43992,test,2020-07-07,"Đường Vũ Phạm Hàm, Phường Yên Hoà, Quận Cầu Giấy, Hà Nội",Quận Cầu Giấy,Phường Yên Hoà,"Nhà mặt phố, mặt tiền",Đã có sổ,5,5 phòng,130 m²,,6 m,"215,38 triệu/m²"
+65183,test,2020-06-20,"Đường Nguyễn Xiển, Phường Thanh Xuân Nam, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Thanh Xuân Nam,"Nhà ngõ, hẻm",Đã có sổ,,4 phòng,4 m²,,,900 triệu/m²
+68178,test,2020-06-18,"Đường Lê Đức Thọ, Phường Mỹ Đình 1, Quận Nam Từ Liêm, Hà Nội",Quận Nam Từ Liêm,Phường Mỹ Đình 1,"Nhà mặt phố, mặt tiền",Đã có sổ,,4 phòng,455 m²,11 m,4 m,"10,99 triệu/m²"
+65098,test,2020-06-20,"Đường Phan Đình Giót, Phường Phương Liệt, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Phương Liệt,"Nhà ngõ, hẻm",Đã có sổ,6,4 phòng,40 m²,,,110 triệu/m²
+19624,test,2020-07-24,"yên nghĩa, Phường Yên Nghĩa, Quận Hà Đông, Hà Nội",Quận Hà Đông,Phường Yên Nghĩa,"Nhà ngõ, hẻm",,,3 phòng,32 m²,,,"52,5 triệu/m²"
+62151,test,2020-06-22,"15E, Đường Chợ Khâm Thiên, Phường Trung Phụng, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Trung Phụng,"Nhà ngõ, hẻm",Giấy tờ khác,5,2 phòng,8 m²,35 m,27 m,"112,5 triệu/m²"
+44147,test,2020-07-07,"Đường Đê La Thành, Phường Thổ Quan, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Thổ Quan,"Nhà mặt phố, mặt tiền",Đã có sổ,3,3 phòng,46 m²,,,"65,22 triệu/m²"
+6876,dev,2020-08-01,"Đường Nhân Hòa, Phường Thanh Xuân Trung, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Thanh Xuân Trung,"Nhà ngõ, hẻm",Đã có sổ,4,5 phòng,50 m²,,4 m,"1,06 tỷ/m²"
+82441,test,2020-03-04,"Đường Yết Kiêu, Phường Cửa Nam, Quận Hoàn Kiếm, Hà Nội",Quận Hoàn Kiếm,Phường Cửa Nam,"Nhà ngõ, hẻm",Đã có sổ,10,nhiều hơn 10 phòng,97 m²,,,"381,44 triệu/m²"
+58452,dev,2020-06-25,"Đường Lý Thường Kiệt, Phường Văn Quán, Quận Hà Đông, Hà Nội",Quận Hà Đông,Phường Văn Quán,"Nhà mặt phố, mặt tiền",,,5 phòng,32 m²,8 m,41 m,"145,31 triệu/m²"
+29802,test,2020-07-17,"Đường Cầu Giấy, Phường Dịch Vọng Hậu, Quận Cầu Giấy, Hà Nội",Quận Cầu Giấy,Phường Dịch Vọng Hậu,"Nhà ngõ, hẻm",,,4 phòng,4 m²,,,"1,2875 tỷ/m²"
+8225,dev,2020-07-31,"Đường Tương Mai||1032, Phường Tương Mai, Quận Hoàng Mai, Hà Nội",Quận Hoàng Mai,Phường Tương Mai,"Nhà ngõ, hẻm",,,4 phòng,63 m²,,,"230,16 triệu/m²"
+53548,test,2020-06-29,"Đường Nguyễn Khang, Phường Trung Hoà, Quận Cầu Giấy, Hà Nội",Quận Cầu Giấy,Phường Trung Hoà,"Nhà ngõ, hẻm",Đã có sổ,5,4 phòng,50 m²,13 m,40 m,104.000 đ/m²
+7392,test,2020-08-01,"Đường Tôn Đức Thắng, Phường Hàng Bột, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Hàng Bột,"Nhà ngõ, hẻm",,,5 phòng,68 m²,,,"80,88 triệu/m²"
+54564,test,2020-06-29,"Đường Mỹ Đình 1, Phường Mỹ Đình 2, Quận Nam Từ Liêm, Hà Nội",Quận Nam Từ Liêm,Phường Mỹ Đình 2,"Nhà mặt phố, mặt tiền",Đã có sổ,,4 phòng,45 m²,,,"71,11 triệu/m²"
+59041,test,2020-06-24,"Đường Quốc lộ 3, Xã Tiên Dương, Huyện Đông Anh, Hà Nội",Huyện Đông Anh,Xã Tiên Dương,"Nhà mặt phố, mặt tiền",Đã có sổ,,1 phòng,5246 m²,,,"30,5 triệu/m²"
+41316,test,2020-07-09,"Đường Triệu Việt Vương, Phường Bùi Thị Xuân, Quận Hai Bà Trưng, Hà Nội",Quận Hai Bà Trưng,Phường Bùi Thị Xuân,"Nhà ngõ, hẻm",,,4 phòng,160 m²,,,625 triệu/m²
+1328,test,2020-08-04,"Đường Khương Thượng, Phường Khương Thượng, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Khương Thượng,"Nhà ngõ, hẻm",Đã có sổ,4,4 phòng,48 m²,,5 m,"118,75 triệu/m²"
+36032,test,2020-07-13,"Đường Hoàng Hoa Thám, Phường Vĩnh Phúc, Quận Ba Đình, Hà Nội",Quận Ba Đình,Phường Vĩnh Phúc,"Nhà ngõ, hẻm",,,4 phòng,40 m²,,,"836,26 triệu/m²"
+6918,test,2020-08-01,"Đường Định Công, Phường Định Công, Quận Hoàng Mai, Hà Nội",Quận Hoàng Mai,Phường Định Công,"Nhà ngõ, hẻm",Đã có sổ,,nhiều hơn 10 phòng,58 m²,,,"11,03 triệu/m²"
+73194,test,2020-06-13,"Phố Cầu Đất, Phường Chương Dương, Quận Hoàn Kiếm, Hà Nội",Quận Hoàn Kiếm,Phường Chương Dương,"Nhà ngõ, hẻm",Đã có sổ,,5 phòng,50 m²,,,136 triệu/m²
+10506,test,2020-07-30,"Đường Cửa Đông, Phường Cửa Đông, Quận Hoàn Kiếm, Hà Nội",Quận Hoàn Kiếm,Phường Cửa Đông,"Nhà ngõ, hẻm",Đã có sổ,7,10 phòng,48 m²,,,"385,42 triệu/m²"
+30579,test,2020-07-17,"Đường Bồ Đề, Phường Bồ Đề, Quận Long Biên, Hà Nội",Quận Long Biên,Phường Bồ Đề,"Nhà mặt phố, mặt tiền",Đã có sổ,5,4 phòng,59 m²,14 m,424 m,"101,69 triệu/m²"
+70391,test,2020-06-16,"Đường Hoàng Mai, Phường Hoàng Văn Thụ, Quận Hoàng Mai, Hà Nội",Quận Hoàng Mai,Phường Hoàng Văn Thụ,"Nhà ngõ, hẻm",Đã có sổ,,4 phòng,61 m²,,,"85,25 triệu/m²"
+54831,test,2020-06-28,"Đường Nguyễn Chí Thanh, Phường Láng Thượng, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Láng Thượng,"Nhà ngõ, hẻm",Đã có sổ,3,3 phòng,48 m²,10 m,5 m,81.250 đ/m²
+80166,test,2020-06-08,"Đường Quốc lộ 21, Xã Phú Cát, Huyện Quốc Oai, Hà Nội",Huyện Quốc Oai,Xã Phú Cát,Nhà phố liền kề,Đã có sổ,3,1 phòng,100 m²,20 m,5 m,12 triệu/m²
+12490,test,2020-07-29,"44, Lê Lợi, Phường Tràng Tiền, Quận Hoàn Kiếm, Hà Nội",Quận Hoàn Kiếm,Phường Tràng Tiền,"Nhà mặt phố, mặt tiền",Đã có sổ,,3 phòng,144 m²,24 m,6 m,"1,597222222 tỷ/m²"
+77214,test,2020-06-10,"Đường Quan Nhân, Phường Nhân Chính, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Nhân Chính,"Nhà ngõ, hẻm",Đã có sổ,,1 phòng,62 m²,177 m,3.6 m,"83,87 triệu/m²"
+35604,test,2020-07-14,"Khu đô thị Hạ Đình, Phường Hạ Đình, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Hạ Đình,"Nhà ngõ, hẻm",Đã có sổ,5,6 phòng,50 m²,,,112 triệu/m²
+41193,test,2020-07-09,"Đường Phùng Hưng, Phường Văn Quán, Quận Hà Đông, Hà Nội",Quận Hà Đông,Phường Văn Quán,"Nhà mặt phố, mặt tiền",,,1 phòng,55 m²,,4.3 m,"54,18 triệu/m²"
+36541,test,2020-07-13,"Đường Trần Quang Diệu, Phường Nam Đồng, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Nam Đồng,"Nhà mặt phố, mặt tiền",Đã có sổ,7,6 phòng,420 m²,,,"33,21 triệu/m²"
+76778,test,2020-06-10,"Đường Láng Hạ, Phường Láng Hạ, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Láng Hạ,"Nhà mặt phố, mặt tiền",,,5 phòng,40 m²,10 m,4 m,10 tỷ/m²
+50397,test,2020-07-02,"Đường Ngõ Giếng, Phường Ô Chợ Dừa, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Ô Chợ Dừa,"Nhà mặt phố, mặt tiền",Đã có sổ,,4 phòng,1200 m²,56 m,18 m,"154,17 triệu/m²"
+1745,test,2020-08-04,"Đường Lê Đức Thọ, Phường Mỹ Đình 1, Quận Nam Từ Liêm, Hà Nội",Quận Nam Từ Liêm,Phường Mỹ Đình 1,"Nhà ngõ, hẻm",Đã có sổ,5,6 phòng,40 m²,,,800 triệu/m²
+47481,test,2020-07-04,"Đường Doãn Kế Thiện, Phường Mai Dịch, Quận Cầu Giấy, Hà Nội",Quận Cầu Giấy,Phường Mai Dịch,"Nhà ngõ, hẻm",,,6 phòng,50 m²,,,72.000 đ/m²
+11992,test,2020-07-29,"Đường Số 2, Xã Minh Phú, Huyện Sóc Sơn, Hà Nội",Huyện Sóc Sơn,Xã Minh Phú,"Nhà ngõ, hẻm",,,1 phòng,77 m²,20 m,4 m,"11,69 triệu/m²"
+14634,test,2020-07-28,"Đường Phương Mai, Phường Phương Mai, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Phương Mai,"Nhà ngõ, hẻm",,,4 phòng,45 m²,12 m,4 m,"244,44 triệu/m²"
+7435,test,2020-08-01,"phùng hưng, Phường Thanh Xuân Nam, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Thanh Xuân Nam,"Nhà mặt phố, mặt tiền",Đã có sổ,10,10 phòng,2400 m²,,,"18,75 triệu/m²"
+75761,test,2020-06-11,"Đường Yên Lãng, Phường Láng Hạ, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Láng Hạ,"Nhà ngõ, hẻm",,,5 phòng,53 m²,12 m,4 m,"107,55 triệu/m²"
+79019,test,2020-06-09,"Đường Thụy Khuê, Phường Thụy Khuê, Quận Tây Hồ, Hà Nội",Quận Tây Hồ,Phường Thụy Khuê,"Nhà ngõ, hẻm",Đã có sổ,5,3 phòng,30 m²,,,"108,33 triệu/m²"
+74226,test,2020-06-12,"Đường Văn Cao, Phường Liễu Giai, Quận Ba Đình, Hà Nội",Quận Ba Đình,Phường Liễu Giai,"Nhà ngõ, hẻm",Đã có sổ,3,4 phòng,78 m²,,,"228,21 triệu/m²"
+46634,test,2020-07-05,"81, Đường Xuân Thủy, Phường Dịch Vọng, Quận Cầu Giấy, Hà Nội",Quận Cầu Giấy,Phường Dịch Vọng,"Nhà ngõ, hẻm",Đã có sổ,,6 phòng,42 m²,11.5 m,4 m,119.047 đ/m²
+40157,test,2020-07-10,"Đường Phúc Lợi, Phường Phúc Lợi, Quận Long Biên, Hà Nội",Quận Long Biên,Phường Phúc Lợi,"Nhà mặt phố, mặt tiền",Đã có sổ,,3 phòng,323 m²,,5 m,"5,57 triệu/m²"
+12407,test,2020-07-29,"33, Lê Lai, Phường Lý Thái Tổ, Quận Hoàn Kiếm, Hà Nội",Quận Hoàn Kiếm,Phường Lý Thái Tổ,"Nhà mặt phố, mặt tiền",Đã có sổ,,3 phòng,143 m²,24 m,6 m,"1,594405594 tỷ/m²"
+55114,test,2020-06-28,"Đường Lạc Long Quân, Phường Xuân La, Quận Tây Hồ, Hà Nội",Quận Tây Hồ,Phường Xuân La,"Nhà ngõ, hẻm",Đã có sổ,4,4 phòng,60 m²,10 m,6 m,"83,33 triệu/m²"
+39199,test,2020-07-10,"Đường Hậu ÁI, Xã Vân Canh, Huyện Hoài Đức, Hà Nội",Huyện Hoài Đức,Xã Vân Canh,"Nhà ngõ, hẻm",Đang chờ sổ,,4 phòng,120 m²,1 m,6 m,"14,58 triệu/m²"
+49276,test,2020-07-03,"19_5, Phường Văn Quán, Quận Hà Đông, Hà Nội",Quận Hà Đông,Phường Văn Quán,"Nhà ngõ, hẻm",Đã có sổ,,3 phòng,37 m²,10 m,4 m,78.378 đ/m²
+20413,test,2020-07-24,"Đường Láng, Phường Láng Thượng, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Láng Thượng,"Nhà ngõ, hẻm",Đã có sổ,4,3 phòng,32 m²,,4.1 m,"118,75 triệu/m²"
+81629,test,2020-06-06,"Đường Hoa Bằng, Phường Yên Hoà, Quận Cầu Giấy, Hà Nội",Quận Cầu Giấy,Phường Yên Hoà,"Nhà mặt phố, mặt tiền",Đã có sổ,,3 phòng,4 m²,,,925 triệu/m²
+14711,test,2020-07-28,"Đường Kim Mã, Phường Kim Mã, Quận Ba Đình, Hà Nội",Quận Ba Đình,Phường Kim Mã,"Nhà mặt phố, mặt tiền",Đã có sổ,5,5 phòng,40 m²,,,"71,25 triệu/m²"
+32357,test,2020-07-16,"89, Đường Thanh Lân, Phường Thanh Trì, Quận Hoàng Mai, Hà Nội",Quận Hoàng Mai,Phường Thanh Trì,"Nhà ngõ, hẻm",Đã có sổ,5,4 phòng,34 m²,7 m,48 m,"60,29 triệu/m²"
+64254,test,2020-06-20,"Đường Phúc Xá, Phường Phúc Xá, Quận Ba Đình, Hà Nội",Quận Ba Đình,Phường Phúc Xá,Nhà biệt thự,Đã có sổ,4,2 phòng,50 m²,,,164 triệu/m²
+53060,dev,2020-06-30,"15, Đường Ngõ Gốc Đề, Phường Hoàng Văn Thụ, Quận Hoàng Mai, Hà Nội",Quận Hoàng Mai,Phường Hoàng Văn Thụ,"Nhà ngõ, hẻm",Đã có sổ,4,4 phòng,51 m²,,4 m,"62,55 triệu/m²"
+37273,test,2020-07-13,"10, Đường Kim Giang||661, Phường Kim Giang, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Kim Giang,"Nhà ngõ, hẻm",Đã có sổ,,4 phòng,60 m²,15 m,6 m,"308,33 triệu/m²"
+23043,test,2020-07-22,"Đường Đinh Tiên Hoàng, Phường Lý Thái Tổ, Quận Hoàn Kiếm, Hà Nội",Quận Hoàn Kiếm,Phường Lý Thái Tổ,"Nhà mặt phố, mặt tiền",Đã có sổ,4,8 phòng,150 m²,,,"1,52 tỷ/m²"
+55580,test,2020-06-27,"Đường Trung Kính, Phường Yên Hoà, Quận Cầu Giấy, Hà Nội",Quận Cầu Giấy,Phường Yên Hoà,"Nhà ngõ, hẻm",Đã có sổ,6,4 phòng,50 m²,,,226 triệu/m²
+55391,test,2020-06-27,"Đường An Hòa, Phường Nguyễn Trãi, Quận Hà Đông, Hà Nội",Quận Hà Đông,Phường Nguyễn Trãi,"Nhà ngõ, hẻm",Đã có sổ,,1 phòng,2 m²,,,990 triệu/m²
+39710,test,2020-07-10,"Đường Bạch Mai, Phường Bạch Mai, Quận Hai Bà Trưng, Hà Nội",Quận Hai Bà Trưng,Phường Bạch Mai,"Nhà ngõ, hẻm",Đã có sổ,5,3 phòng,30 m²,8 m,4 m,"66,67 triệu/m²"
+52432,test,2020-06-30,"Đường Phương Mai, Phường Phương Mai, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Phương Mai,"Nhà ngõ, hẻm",Đã có sổ,4,4 phòng,35 m²,,,"128,57 triệu/m²"
+63361,test,2020-06-22,"Đường Bạch Mai, Phường Cầu Dền, Quận Hai Bà Trưng, Hà Nội",Quận Hai Bà Trưng,Phường Cầu Dền,"Nhà mặt phố, mặt tiền",Đã có sổ,5,5 phòng,90 m²,,,"222,22 triệu/m²"
+35571,dev,2020-07-14,"Đường Nguyễn Lân, Phường Phương Liệt, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Phương Liệt,"Nhà ngõ, hẻm",Đã có sổ,4,3 phòng,39 m²,,,"84,62 triệu/m²"
+39788,test,2020-07-10,"Đường Đội Cấn, Phường Cống Vị, Quận Ba Đình, Hà Nội",Quận Ba Đình,Phường Cống Vị,"Nhà ngõ, hẻm",Đã có sổ,4,2 phòng,35 m²,,7 m,"112,86 triệu/m²"
+8980,test,2020-07-31,"Đường Kim Giang, Phường Kim Giang, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Kim Giang,"Nhà ngõ, hẻm",,,4 phòng,40 m²,,,"97,5 triệu/m²"
+52425,test,2020-06-30,"Đường Liên Cơ, Phường Mỹ Đình 2, Quận Nam Từ Liêm, Hà Nội",Quận Nam Từ Liêm,Phường Mỹ Đình 2,"Nhà ngõ, hẻm",,,4 phòng,3 m²,,,"1,083333333 tỷ/m²"
+41774,test,2020-07-09,"Đường Lê Thanh Nghị, Phường Bách Khoa, Quận Hai Bà Trưng, Hà Nội",Quận Hai Bà Trưng,Phường Bách Khoa,"Nhà ngõ, hẻm",,,3 phòng,16 m²,,,"362,5 triệu/m²"
+33876,test,2020-07-15,"Đường Võ Nguyên Giáp, Xã Vĩnh Ngọc, Huyện Đông Anh, Hà Nội",Huyện Đông Anh,Xã Vĩnh Ngọc,"Nhà mặt phố, mặt tiền",,,1 phòng,20 m²,,,"10,5 triệu/m²"
+62589,test,2020-06-22,"Đường Kim Mã, Phường Kim Mã, Quận Ba Đình, Hà Nội",Quận Ba Đình,Phường Kim Mã,"Nhà mặt phố, mặt tiền",Đã có sổ,5,6 phòng,60 m²,20 m,45 m,400.000 đ/m²
+65059,test,2020-06-20,"Đường Phố Vọng, Phường Đồng Tâm, Quận Hai Bà Trưng, Hà Nội",Quận Hai Bà Trưng,Phường Đồng Tâm,"Nhà mặt phố, mặt tiền",Đã có sổ,5,2 phòng,33 m²,,5 m,"1,409090909 tỷ/m²"
+3320,test,2020-08-03,"Đường Ô Chợ Dừa, Phường Ô Chợ Dừa, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Ô Chợ Dừa,"Nhà mặt phố, mặt tiền",Đã có sổ,4,4 phòng,100 m²,,3.6 m,220 triệu/m²
+49828,dev,2020-07-02,"Đường Phạm Ngọc Thạch, Phường Kim Liên, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Kim Liên,"Nhà ngõ, hẻm",,,3 phòng,42 m²,10 m,4 m,"61,9 triệu/m²"
+15018,test,2020-07-28,"Đường Văn Quán, Phường Văn Quán, Quận Hà Đông, Hà Nội",Quận Hà Đông,Phường Văn Quán,"Nhà ngõ, hẻm",Đã có sổ,4,4 phòng,45 m²,,3.5 m,"58,89 triệu/m²"
+75176,test,2020-06-11,"Đường Định Công Hạ, Phường Định Công, Quận Hoàng Mai, Hà Nội",Quận Hoàng Mai,Phường Định Công,"Nhà mặt phố, mặt tiền",Đã có sổ,,4 phòng,30 m²,,,90 triệu/m²
+78514,test,2020-06-09,"Đường Thạch Cầu, Phường Bồ Đề, Quận Long Biên, Hà Nội",Quận Long Biên,Phường Bồ Đề,"Nhà ngõ, hẻm",Đã có sổ,2,3 phòng,38 m²,700 m,410 m,"39,47 triệu/m²"
+42034,test,2020-07-08,"Đường Chợ Khâm Thiên, Phường Khâm Thiên, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Khâm Thiên,"Nhà ngõ, hẻm",,,3 phòng,15 m²,,,8 tỷ/m²
+15016,test,2020-07-28,"Đường Trung Kính||886, Phường Yên Hoà, Quận Cầu Giấy, Hà Nội",Quận Cầu Giấy,Phường Yên Hoà,"Nhà mặt phố, mặt tiền",,,4 phòng,42 m²,,,100 triệu/m²
+9180,test,2020-07-31,"Đường Bùi Xương Trạch, Phường Khương Đình, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Khương Đình,"Nhà mặt phố, mặt tiền",Đã có sổ,,3 phòng,32 m²,,,100 triệu/m²
+55488,test,2020-06-27,"19, Đường 19/5, Phường Văn Quán, Quận Hà Đông, Hà Nội",Quận Hà Đông,Phường Văn Quán,"Nhà ngõ, hẻm",Đã có sổ,5,4 phòng,35 m²,7 m,4 m,"3,09 triệu/m²"
+78107,test,2020-06-09,"Đường Lê Trọng Tấn, Xã Vân Canh, Huyện Hoài Đức, Hà Nội",Huyện Hoài Đức,Xã Vân Canh,"Nhà ngõ, hẻm",Đã có sổ,4,3 phòng,30 m²,,,"5,833333333 tỷ/m²"
+54107,test,2020-06-29,"Đường Bùi Xương Trạch, Phường Khương Trung, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Khương Trung,"Nhà ngõ, hẻm",Đã có sổ,5,4 phòng,39 m²,,3.8 m,"66,67 triệu/m²"
+7744,test,2020-07-31,"Yên Lộ, Phường Yên Nghĩa, Quận Hà Đông, Hà Nội",Quận Hà Đông,Phường Yên Nghĩa,"Nhà ngõ, hẻm",Đã có sổ,,4 phòng,36 m²,10 m,36 m,"52,78 triệu/m²"
+64221,test,2020-06-20,"Đường Nguyễn Quý Đức, Phường Thanh Xuân Bắc, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Thanh Xuân Bắc,"Nhà ngõ, hẻm",Đã có sổ,2,2 phòng,48 m²,,,"68,75 triệu/m²"
+50631,test,2020-07-02,"Đường Trần Quang Diệu, Phường Ô Chợ Dừa, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Ô Chợ Dừa,"Nhà ngõ, hẻm",Đã có sổ,7,6 phòng,70 m²,,,"285,71 triệu/m²"
+18549,test,2020-07-25,Đường Phú Diễn,Quận Bắc Từ Liêm,Phường Phú Diễn,Nhà phố liền kề,Giấy tờ khác,,1 phòng,87 m²,,,"13,22 triệu/m²"
+81066,test,2020-06-07,"Đường Võ Thị Sáu, Phường Thanh Nhàn, Quận Hai Bà Trưng, Hà Nội",Quận Hai Bà Trưng,Phường Thanh Nhàn,"Nhà ngõ, hẻm",,,3 phòng,56 m²,,12 m,"258,93 triệu/m²"
+55215,test,2020-06-28,"Đường Đa Phúc, Xã Tiên Dược, Huyện Sóc Sơn, Hà Nội",Huyện Sóc Sơn,Xã Tiên Dược,"Nhà ngõ, hẻm",Đã có sổ,1,1 phòng,64 m²,16 m,4 m,"13,44 triệu/m²"
+47788,test,2020-07-04,"Đường Xuân La, Phường Xuân La, Quận Tây Hồ, Hà Nội",Quận Tây Hồ,Phường Xuân La,"Nhà mặt phố, mặt tiền",Đã có sổ,5,4 phòng,70 m²,10 m,7 m,"117,14 triệu/m²"
+32643,test,2020-07-16,"15 hẻm 127/15/1, Đường Văn Cao, Phường Liễu Giai, Quận Ba Đình, Hà Nội",Quận Ba Đình,Phường Liễu Giai,"Nhà ngõ, hẻm",Đang chờ sổ,4,2 phòng,9 m²,2 m,4 m,"133,33 triệu/m²"
+70986,test,2020-06-16,"Đường Khương Đình, Phường Khương Đình, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Khương Đình,"Nhà ngõ, hẻm",Đã có sổ,4,4 phòng,50 m²,,,66 triệu/m²
+19234,test,2020-07-24,"NGuyên Hông, Phường Láng Hạ, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Láng Hạ,"Nhà ngõ, hẻm",,,2 phòng,24 m²,11.3 m,3 m,"79,17 triệu/m²"
+19299,dev,2020-07-24,"61, Đường Kim Mã, Phường Ngọc Khánh, Quận Ba Đình, Hà Nội",Quận Ba Đình,Phường Ngọc Khánh,"Nhà ngõ, hẻm",Đã có sổ,5,1 phòng,42 m²,,,"285,71 triệu/m²"
+72967,dev,2020-06-13,"Đường Xã Đàn, Phường Phương Liên, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Phương Liên,"Nhà ngõ, hẻm",Đã có sổ,,4 phòng,50 m²,8 m,6 m,93 triệu/m²
+26768,test,2020-07-20,"Đường Trần Quang Diệu, Phường Trung Liệt, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Trung Liệt,"Nhà mặt phố, mặt tiền",,,3 phòng,30 m²,,,"3,33 triệu/m²"
+52810,test,2020-06-30,"Đường Kim Hoa, Phường Kim Liên, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Kim Liên,"Nhà ngõ, hẻm",Đã có sổ,,4 phòng,36 m²,,,"104,17 triệu/m²"
+2204,test,2020-08-04,"Đường Cầu Giấy, Phường Yên Hoà, Quận Cầu Giấy, Hà Nội",Quận Cầu Giấy,Phường Yên Hoà,"Nhà ngõ, hẻm",,,nhiều hơn 10 phòng,1200 m²,25 m,6 m,"19,92 triệu/m²"
+53224,test,2020-06-30,"Đường Mai Đình, Xã Mai Đình, Huyện Sóc Sơn, Hà Nội",Huyện Sóc Sơn,Xã Mai Đình,"Nhà ngõ, hẻm",Đã có sổ,,4 phòng,154 m²,,,"11,5 triệu/m²"
+25552,test,2020-07-21,"ngõ 70, Đường Ngọc Hà, Phường Đội Cấn, Quận Ba Đình, Hà Nội",Quận Ba Đình,Phường Đội Cấn,"Nhà ngõ, hẻm",Đã có sổ,,1 phòng,28 m²,,,"9,64 triệu/m²"
+41866,test,2020-07-09,"Đường Huỳnh Thúc Kháng, Phường Láng Hạ, Quận Đống Đa, Hà Nội",Quận Đống Đa,Phường Láng Hạ,"Nhà ngõ, hẻm",,,4 phòng,58 m²,,,"237,93 triệu/m²"
+47088,test,2020-07-05,"Đường Bùi Xương Trạch, Phường Khương Đình, Quận Thanh Xuân, Hà Nội",Quận Thanh Xuân,Phường Khương Đình,"Nhà ngõ, hẻm",Đang chờ sổ,,6 phòng,52 m²,13 m,4 m,"67,31 triệu/m²"
+2683,test,2020-08-03,"Đường Đào Duy Từ, Phường Hàng Bông, Quận Hoàn Kiếm, Hà Nội",Quận Hoàn Kiếm,Phường Hàng Bông,"Nhà mặt phố, mặt tiền",,,1 phòng,38 m²,,,"763,16 triệu/m²"
