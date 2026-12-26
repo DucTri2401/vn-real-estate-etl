@@ -16,7 +16,7 @@ from llm_eval.prompts import RESPONSE_SCHEMA, SYSTEM_INSTRUCTION
 CACHE_DIR = Path("llm_eval/cache")
 TIMEOUT_SECONDS = 30
 MAX_ATTEMPTS = 4
-SECONDS_BETWEEN_CALLS = 5  # 12 lần/phút, dưới giới hạn 15 của gói miễn phí
+SECONDS_BETWEEN_CALLS = 1
 RETRY_STATUS = {408, 500, 502, 503, 504}
 
 _last_call = None
