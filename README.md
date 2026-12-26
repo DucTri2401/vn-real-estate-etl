@@ -1,5 +1,7 @@
 # Vietnam Real Estate ETL Pipeline
 
+[![tests](https://github.com/DucTri2401/vn-real-estate-etl/actions/workflows/tests.yml/badge.svg)](https://github.com/DucTri2401/vn-real-estate-etl/actions/workflows/tests.yml)
+
 An end-to-end ETL pipeline that cleans **82,497 raw Hanoi housing listings** (2019–2020), loads them into a normalized **MySQL** database, and explores prices with SQL and a **Streamlit** dashboard.
 
 ![Dashboard](docs/dashboard.png)
@@ -102,6 +104,18 @@ Queries in [`sql/analysis.sql`](sql/analysis.sql). SQL uses averages; the dashbo
 3. **Legal status matters.** "Pending certificate" and "other papers" listings are **28–31% cheaper** than "has certificate". Listings with *unknown* status price almost the same as "has certificate" (101.1 vs 102.6), supporting the decision to keep them.
 4. **More floors, higher price/m²** (92.7 at 4 floors → 304.2 at 10), but floors are only known for 44% of listings, groups above 7 floors are small, and tall houses are often street-front — this is correlation, not causation.
 
+## LLM evaluation
+
+[`llm_eval/`](llm_eval/README.md) tests whether an LLM finds wrong prices and areas better than the rule-based filter in this pipeline, using 200 hand-labeled listings.
+
+| Method | Precision | Recall | Cost per 1,000 listings |
+| --- | --- | --- | --- |
+| Rules | 98.6% | 70.9% | $0 |
+| LLM with reference data | 89.9% | 95.1% | $0.37 |
+| Hybrid (LLM on suspicious listings only) | 91.4% | 93.2% | $0.03 |
+
+Most of the LLM's gain is on judgment calls. On clear errors it was not measurably better than the rules. [Full results and limitations](llm_eval/README.md)
+
 ## Limitations
 
 - **90% of listings were posted in June–July 2020**, so the data **cannot show price trends over time**.
@@ -117,6 +131,7 @@ Queries in [`sql/analysis.sql`](sql/analysis.sql). SQL uses averages; the dashbo
 ├── notebooks/01_explore.ipynb   # exploration & cleaning decisions
 ├── sql/schema.sql       # 5-table schema
 ├── sql/analysis.sql     # analysis queries
+├── llm_eval/            # LLM vs. rules evaluation
 └── src/
     ├── transform.py     # cleaning functions + tests
     ├── load.py          # load into MySQL
