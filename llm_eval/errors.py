@@ -5,6 +5,7 @@
 import pandas as pd
 
 from llm_eval.context import load_listings
+from llm_eval.metrics import bootstrap_indices, f1_difference, scores
 from llm_eval.report import collect_methods, load_truth
 from llm_eval.run_eval import RESULTS_DIR
 
@@ -38,6 +39,15 @@ def main():
         }
     print("Số lỗi theo tầng (FP = báo nhầm, FN = bỏ sót):")
     print(pd.DataFrame(summary).fillna(0).astype(int).sort_index().to_string())
+    # Phân tích thêm SAU khi xem kết quả: bỏ các ca cần phán đoán, chỉ xét lỗi rõ ràng
+    clear = known[known["group"] != "judgment"]
+    actual = clear["label"].eq(1).to_numpy()
+    indices = bootstrap_indices(clear["stratum"])
+    print("\nF1 khi chỉ xét lỗi rõ ràng, và chênh lệch so với bộ lọc:")
+    for name in methods:
+        flagged, rule = clear[name].to_numpy(dtype=bool), clear["rule"].to_numpy(dtype=bool)
+        diff, (low, high) = f1_difference(actual, flagged, rule, indices)
+        print(f"  {name:<7} {scores(actual, flagged)['f1']:.1%}   {diff:+.3f} [{low:+.3f}, {high:+.3f}]")
     print(f"\nMọi cách đều sai: {int(wrong.all(axis=1).sum())} tin")
     print(f"Đã lưu {int(wrong.any(axis=1).sum())} tin vào {path}")
 
