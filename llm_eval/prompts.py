@@ -12,7 +12,7 @@ from llm_eval.context import load_listings
 from llm_eval.label_tool import price_in_million
 from src.transform import parse_area
 
-PROMPT_VERSION = "v1"  # tăng lên mỗi khi sửa prompt, để cache không dùng nhầm kết quả cũ
+PROMPT_VERSION = "v2"  # tăng lên mỗi khi sửa prompt, để cache không dùng nhầm kết quả cũ
 MIN_GROUP_SIZE = 30
 
 # Không có ngưỡng nào của src/transform.py ở đây: nếu có, LLM chỉ chép lại bộ lọc
@@ -24,7 +24,9 @@ Decide whether the PRICE or the AREA of the listing was most likely entered wron
 Rules:
 - Judge the values as written. If a price or area only makes sense after correcting a typo or a unit, it is an anomaly.
 - Expensive, cheap, large or rare is not the same as wrong. If the value can plausibly be real, it is not an anomaly.
-- Only price and area count. If only the length, width, floors or bedrooms look wrong, it is not an anomaly.
+- Do not assume advantages that the listing does not mention, such as an exceptional location. An alley house (Nhà ngõ, hẻm) does not have street-front value just because its address names a well-known street.
+- Only price and area count. Length and width are supporting evidence only. If they contradict the area, first check whether a unit or decimal mistake in the length or width explains it, such as centimetres typed as metres. If the area and price are reasonable on their own, it is not an anomaly, however strange the length or width looks.
+- If only the floors or bedrooms look wrong, it is not an anomaly.
 - Missing information is not evidence of an error.
 
 Answer in JSON with these fields:

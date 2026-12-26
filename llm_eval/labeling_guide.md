@@ -77,6 +77,13 @@ After a few days, 30 test listings are labeled again to measure how consistent t
 - **First pass (discarded):** the dev set and part of the test set. The annotator's understanding of the rules changed along the way, so early and late labels were not comparable.
 - **Final pass:** all listings labeled again from the start with this version of the guide, before any LLM call and before opening the rule filter's output.
 
+## Planned breakdown of results
+
+Decided before any LLM call on the test set. Besides the overall metrics, recall is reported for two groups of anomalies:
+
+- **Clear errors:** area errors, prices that are too low, and prices that are too high with a `chia10` or `chia100` note.
+- **Judgment calls:** prices labeled too high without such a note. They look unrealistic, but no specific typo explains them.
+
 ## Known limitations
 
 - The annotator had already seen the listings from the first pass, and had discussed how to apply the rules to some of them with an AI assistant.

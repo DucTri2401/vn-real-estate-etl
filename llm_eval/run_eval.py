@@ -52,7 +52,9 @@ def print_disagreements(results):
         checked += 1
         if r.is_anomaly != (label == "1"):
             different.append((r, labels[r.row_id]))
-    print(f"\nSo được {checked} tin, khác nhãn của bạn {len(different)} tin")
+    false_alarms = sum(r.is_anomaly for r, _ in different)
+    print(f"\nSo được {checked} tin, khác nhãn của bạn {len(different)} tin "
+          f"(báo nhầm {false_alarms}, bỏ sót {len(different) - false_alarms})")
     for r, label in different:
         note = f" ({label['note']})" if label["note"] else ""
         print(f"\nMã {r.row_id}: bạn chọn {label['reason']}{note}, "
@@ -71,7 +73,7 @@ def main():
 
     results = run(split, variant)
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
-    path = RESULTS_DIR / f"predictions_{split}_{variant}.csv"
+    path = RESULTS_DIR / f"predictions_{split}_{variant}_{PROMPT_VERSION}.csv"
     results.to_csv(path, index=False, encoding="utf-8-sig")
 
     print(f"\nĐã lưu {path}")
