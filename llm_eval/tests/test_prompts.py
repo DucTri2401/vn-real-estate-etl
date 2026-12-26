@@ -18,7 +18,8 @@ def make_prices(same_group, same_district, same_type):
     rows = [("Quận Một", "Nhà ngõ, hẻm", 80.0)] * same_group
     rows += [("Quận Một", "Nhà biệt thự", 150.0)] * same_district
     rows += [("Quận Hai", "Nhà ngõ, hẻm", 60.0)] * same_type
-    return pd.DataFrame(rows, columns=["Quận", "Loại hình nhà ở", "price_million"])
+    prices = pd.DataFrame(rows, columns=["Quận", "Loại hình nhà ở", "price_million"])
+    return prices.assign(area_m2=50.0)
 
 
 def test_prompt_b_is_prompt_a_plus_reference():
@@ -28,6 +29,13 @@ def test_prompt_b_is_prompt_a_plus_reference():
     assert prompt_b.startswith(prompt_a)
     assert "REFERENCE" not in prompt_a
     assert "80.0 million VND" in prompt_b
+
+
+def test_prompt_d_adds_price_and_area_reference():
+    prompt = build_prompt(ROW, "D", make_prices(30, 0, 0))
+    assert prompt.startswith(build_prompt(ROW, "A"))
+    assert "p10 80.0, median 80.0, p90 80.0" in prompt
+    assert "p1 50.0, median 50.0, p99 50.0" in prompt
 
 
 def test_computed_values_and_missing_field():

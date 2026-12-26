@@ -3,6 +3,7 @@
     python -m llm_eval.run_eval dev A
     python -m llm_eval.run_eval dev B
     python -m llm_eval.run_eval dev C            # agent
+    python -m llm_eval.run_eval dev D            # số liệu như agent, nhưng chỉ một lần gọi
     python -m llm_eval.run_eval test A --final   # chỉ chạy khi đã chốt prompt
 """
 import json
@@ -28,7 +29,7 @@ def run(split, variant):
     if variant == "C":
         data = load_tool_data(listings.index)
     else:
-        data = load_reference_prices(listings.index) if variant == "B" else None
+        data = load_reference_prices(listings.index) if variant in ("B", "D") else None
 
     results = []
     for i, (row_id, row) in enumerate(rows.iterrows(), start=1):
@@ -83,7 +84,7 @@ def main():
     args = sys.argv[1:]
     final = "--final" in args
     args = [a for a in args if a != "--final"]
-    if len(args) != 2 or args[0] not in ("dev", "test") or args[1] not in ("A", "B", "C"):
+    if len(args) != 2 or args[0] not in ("dev", "test") or args[1] not in ("A", "B", "C", "D"):
         sys.exit(__doc__)
     split, variant = args
     if split == "test" and not final:

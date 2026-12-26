@@ -84,10 +84,16 @@ Decided before any LLM call on the test set. Besides the overall metrics, recall
 - **Clear errors:** area errors, prices that are too low, and prices that are too high with a `chia10` or `chia100` note.
 - **Judgment calls:** prices labeled too high without such a note. They look unrealistic, but no specific typo explains them.
 
+Also fixed in advance:
+
+- **Prompt D** is a control for the agent (C). It receives the same kind of reference data in a single call, so C − D shows what the agent loop adds beyond the data itself.
+- **Hybrid** asks the LLM only about suspicious listings: flagged by the rules, close to a rule limit, or with length × width far from the area. All others count as normal. Its LLM is the variant with the fewest dev errors, and the cheaper one on a tie.
+- **Invalid LLM output** counts as flagged, because it is sent to a person for review.
+
 ## Known limitations
 
 - The annotator had already seen the listings from the first pass, and had discussed how to apply the rules to some of them with an AI assistant.
 - The rules were refined during the first pass with help from the same assistant. The annotator chose every label.
 - There is a single annotator, who is not a real-estate expert.
 - The annotator wrote the rule thresholds in an earlier project, so some bias towards them is possible.
-- The annotator sees reference prices and areas. Prompt B receives the median price from the same table, which may favour prompt B over prompt A.
+- The annotator sees reference prices and areas. Prompts B, C and D receive data from the same source, which may favour them over prompt A and the rules.

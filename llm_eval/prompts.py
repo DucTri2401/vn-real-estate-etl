@@ -1,4 +1,4 @@
-"""Phần 4: tạo prompt A (chỉ tin đăng) và prompt B (thêm giá trung vị khu vực).
+"""Tạo prompt A (chỉ tin đăng), B (thêm giá trung vị) và D (thêm đủ số liệu giá, diện tích).
 
 Xem thử prompt của một tin dev, không gọi API:
     python -m llm_eval.prompts 25891 B
@@ -86,16 +86,17 @@ def listing_text(row):
 
 
 def load_reference_prices(sample_ids):
-    """Giá (triệu/m²) của các tin NGOÀI tập dev và test."""
+    """Giá (triệu/m²) và diện tích (m²) của các tin NGOÀI tập dev và test."""
     raw = pd.read_csv(RAW_PATH)
     raw.index.name = "row_id"
     others = prepare(raw).drop(index=sample_ids, errors="ignore")
     others["price_million"] = others["price_vnd_m2"] / 1e6
-    return others[["Quận", "Loại hình nhà ở", "price_million"]].dropna()
+    columns = ["Quận", "Loại hình nhà ở", "price_million", "area_m2"]
+    return others[columns].dropna(subset=["price_million"])
 
 
-def find_reference(row, prices):
-    """Trung vị của nhóm hẹp nhất có ít nhất MIN_GROUP_SIZE tin."""
+def find_group(row, prices):
+    """Nhóm hẹp nhất có ít nhất MIN_GROUP_SIZE tin. Trả về (tên phạm vi, các tin trong nhóm)."""
     same_district = prices["Quận"] == row["Quận"]
     same_type = prices["Loại hình nhà ở"] == row["Loại hình nhà ở"]
     scopes = [
@@ -104,10 +105,35 @@ def find_reference(row, prices):
         ("same house type, all of Hanoi", same_type),
     ]
     for scope, mask in scopes:
-        group = prices.loc[mask, "price_million"]
-        if len(group) >= MIN_GROUP_SIZE:
-            return {"scope": scope, "median": group.median(), "n": len(group)}
-    return None
+        if mask.sum() >= MIN_GROUP_SIZE:
+            return scope, prices[mask]
+    return None, None
+
+
+def find_reference(row, prices):
+    """Trung vị giá cho prompt B."""
+    scope, group = find_group(row, prices)
+    if group is None:
+        return None
+    return {"scope": scope, "median": group["price_million"].median(), "n": len(group)}
+
+
+def full_reference_text(row, prices):
+    """Số liệu cho prompt D: cùng loại thông tin mà agent tra được, nhưng đưa sẵn trong một lần gọi."""
+    scope, group = find_group(row, prices)
+    if group is None:
+        return "REFERENCE\nNo comparable listings available."
+    price, area = group["price_million"], group["area_m2"]
+    return (
+        "REFERENCE\n"
+        f"{len(group)} comparable listings ({scope})\n"
+        f"Price per m2 (million VND): p10 {price.quantile(0.1):.1f}, "
+        f"median {price.median():.1f}, p90 {price.quantile(0.9):.1f}\n"
+        f"Area (m2): p1 {area.quantile(0.01):.1f}, "
+        f"median {area.median():.1f}, p99 {area.quantile(0.99):.1f}\n"
+        "The reference data may contain errors, and being far from the median "
+        "does not prove that a value is wrong."
+    )
 
 
 def reference_text(reference):
@@ -121,23 +147,25 @@ def reference_text(reference):
 
 
 def build_prompt(row, variant, prices=None):
-    """Prompt A và B giống hệt nhau, B chỉ thêm khối REFERENCE ở cuối."""
+    """Các prompt giống hệt nhau, B và D chỉ thêm khối REFERENCE ở cuối."""
     if variant == "A":
         return listing_text(row)
     if variant == "B":
         return listing_text(row) + "\n\n" + reference_text(find_reference(row, prices))
+    if variant == "D":
+        return listing_text(row) + "\n\n" + full_reference_text(row, prices)
     raise ValueError(f"Không có prompt '{variant}'")
 
 
 def main():
-    if len(sys.argv) != 3 or not sys.argv[1].isdigit() or sys.argv[2] not in ("A", "B"):
+    if len(sys.argv) != 3 or not sys.argv[1].isdigit() or sys.argv[2] not in ("A", "B", "D"):
         sys.exit(__doc__)
     row_id, variant = int(sys.argv[1]), sys.argv[2]
     listings = load_listings()
     dev = listings[listings["split"] == "dev"]
     if row_id not in dev.index:
         sys.exit(f"Mã {row_id} không thuộc tập dev. Chỉ xem và chỉnh prompt trên tập dev.")
-    prices = load_reference_prices(listings.index) if variant == "B" else None
+    prices = load_reference_prices(listings.index) if variant != "A" else None
     print("\n" + SYSTEM_INSTRUCTION + "\n\n" + "-" * 60 + "\n")
     print(build_prompt(dev.loc[row_id], variant, prices))
 
