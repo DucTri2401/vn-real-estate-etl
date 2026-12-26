@@ -2,13 +2,16 @@
 
     python -m llm_eval.run_eval dev A
     python -m llm_eval.run_eval dev B
+    python -m llm_eval.run_eval dev C            # agent
     python -m llm_eval.run_eval test A --final   # chỉ chạy khi đã chốt prompt
 """
+import json
 import sys
 from pathlib import Path
 
 import pandas as pd
 
+from llm_eval.agent import ask_agent, load_tool_data
 from llm_eval.build_testset import OUT_DIR
 from llm_eval.context import load_listings
 from llm_eval.label_tool import load_labels
@@ -22,12 +25,18 @@ RESULTS_DIR = Path("llm_eval/results")
 def run(split, variant):
     listings = load_listings()
     rows = listings[listings["split"] == split]
-    prices = load_reference_prices(listings.index) if variant == "B" else None
+    if variant == "C":
+        data = load_tool_data(listings.index)
+    else:
+        data = load_reference_prices(listings.index) if variant == "B" else None
 
     results = []
     for i, (row_id, row) in enumerate(rows.iterrows(), start=1):
         try:
-            result = ask(build_prompt(row, variant, prices))
+            if variant == "C":
+                result = ask_agent(row, data)
+            else:
+                result = ask(build_prompt(row, variant, data))
         except ApiError as exc:
             result = needs_review(f"API error: {exc}")
         except StopRun as exc:
@@ -38,6 +47,15 @@ def run(split, variant):
         source = "cache" if result.get("from_cache") else f"{result.get('latency_s', '-')} giây"
         print(f"[{split} {variant}] {i}/{len(rows)}  mã {row_id}  {result['status']}  {source}")
     return pd.DataFrame(results)
+
+
+def print_agent_usage(results):
+    """Agent đã gọi API và tra cứu bao nhiêu lần?"""
+    traces = results["tool_trace"].dropna().apply(json.loads)
+    tools = pd.Series([step["tool"] for trace in traces for step in trace], dtype=object)
+    print("Số lần gọi API mỗi tin:", results["api_calls"].value_counts().sort_index().to_dict())
+    print("Số tin không cần tra cứu:", int(traces.apply(len).eq(0).sum()))
+    print("Số lần dùng từng hàm:", tools.value_counts().to_dict())
 
 
 def print_disagreements(results):
@@ -65,7 +83,7 @@ def main():
     args = sys.argv[1:]
     final = "--final" in args
     args = [a for a in args if a != "--final"]
-    if len(args) != 2 or args[0] not in ("dev", "test") or args[1] not in ("A", "B"):
+    if len(args) != 2 or args[0] not in ("dev", "test") or args[1] not in ("A", "B", "C"):
         sys.exit(__doc__)
     split, variant = args
     if split == "test" and not final:
@@ -82,6 +100,8 @@ def main():
         print("Latency trung vị:", round(results["latency_s"].median(), 2), "giây")
         print("Token trung bình (vào / ra / suy nghĩ):",
               *(round(results[c].mean()) for c in ("input_tokens", "output_tokens", "thought_tokens")))
+    if variant == "C" and "tool_trace" in results:
+        print_agent_usage(results)
     if split == "dev":
         print_disagreements(results)
 
