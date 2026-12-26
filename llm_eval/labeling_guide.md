@@ -56,8 +56,8 @@ Written after the key, lower case, without accents, e.g. `1 x1000`. Notes are ne
 
 | Code | Meaning |
 | --- | --- |
-| `x1000`, `x10` | The price becomes reasonable when multiplied by this factor |
-| `chia10` | The price becomes reasonable when divided by 10 |
+| `x1000`, `x100`, `x10` | The price becomes reasonable when multiplied by this factor |
+| `chia10`, `chia100` | The price becomes reasonable when divided by this factor |
 | `giarac` | Placeholder price, such as 1 đ/m² |
 | `gia` | The price also looks wrong, as a result of another error |
 | `dientich` | The area is also wrong, independently of the main reason |
