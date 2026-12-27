@@ -132,8 +132,9 @@ Most of the LLM's gain is on judgment calls. On clear errors it was not measurab
 ├── sql/schema.sql       # 5-table schema
 ├── sql/analysis.sql     # analysis queries
 ├── llm_eval/            # LLM vs. rules evaluation
+├── tests/               # pipeline tests
 └── src/
-    ├── transform.py     # cleaning functions + tests
+    ├── transform.py     # cleaning functions
     ├── load.py          # load into MySQL
     ├── main.py          # run the full pipeline
     └── dashboard.py     # Streamlit dashboard
@@ -141,11 +142,11 @@ Most of the LLM's gain is on judgment calls. On clear errors it was not measurab
 
 ## How to run
 
-1. Install: `python -m venv .venv`, activate it, then `pip install -r requirements.txt`
+1. Install: `python -m venv .venv`, activate it, then `pip install -r requirements-dev.txt`
 2. Download `VN_housing_dataset.csv` from [Kaggle](https://www.kaggle.com/datasets/ladcva/vietnam-housing-dataset-hanoi) into `data/raw/`
 3. In MySQL: `CREATE DATABASE real_estate;` then run `sql/schema.sql`
 4. Copy `.env.example` to `.env` and fill in your MySQL password
-5. Run tests: `python src/transform.py`
+5. Run tests: `python -m pytest -q`
 6. Run pipeline: `python src/main.py`
 7. Dashboard: `streamlit run src/dashboard.py`
 

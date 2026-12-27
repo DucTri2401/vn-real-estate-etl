@@ -149,13 +149,13 @@ These are rough estimates. Each listing in the "everything else" stratum stands 
 Run everything from the repository root.
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements-dev.txt
 python -m pytest llm_eval/tests -q     # 59 tests, no API key needed
 python -m llm_eval.report test         # rebuild the results from saved predictions
 python -m llm_eval.errors              # rebuild the error table
 ```
 
-`requirements.txt` was created on Windows. The report also needs `data/raw/VN_housing_dataset.csv` from [Kaggle](https://www.kaggle.com/datasets/ladcva/vietnam-housing-dataset-hanoi).
+The report also needs `data/raw/VN_housing_dataset.csv` from [Kaggle](https://www.kaggle.com/datasets/ladcva/vietnam-housing-dataset-hanoi).
 
 To call the API yourself, copy `.env.example` to `.env`, add a `GEMINI_API_KEY`, then:
 
