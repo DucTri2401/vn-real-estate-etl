@@ -16,6 +16,7 @@ def main():
     rejected = find_rejected(raw, clean)                         # Trước enrich: cần index gốc
     print_rejected_report(raw, clean, rejected)
     rejected.to_csv(REJECTED_PATH, index=False, encoding="utf-8")
+    clean.insert(0, "raw_row", clean.index)                      # Để truy ngược về dòng gốc
     clean = enrich(clean)                                        # Nguồn thứ hai: mã hành chính
     clean.to_csv(CLEAN_PATH, index=False, encoding="utf-8")
     load(clean, get_engine())                                    # Load
