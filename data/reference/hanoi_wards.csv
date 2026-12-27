@@ -1,0 +1,580 @@
+district_code,district,district_en,ward_code,ward,ward_en
+001,Quận Ba Đình,Ba Dinh District,00001,Phường Phúc Xá,Phuc Xa Ward
+001,Quận Ba Đình,Ba Dinh District,00004,Phường Trúc Bạch,Truc Bach Ward
+001,Quận Ba Đình,Ba Dinh District,00006,Phường Vĩnh Phúc,Vinh Phuc Ward
+001,Quận Ba Đình,Ba Dinh District,00007,Phường Cống Vị,Cong Vi Ward
+001,Quận Ba Đình,Ba Dinh District,00008,Phường Liễu Giai,Lieu Giai Ward
+001,Quận Ba Đình,Ba Dinh District,00010,Phường Nguyễn Trung Trực,Nguyen Trung Truc Ward
+001,Quận Ba Đình,Ba Dinh District,00013,Phường Quán Thánh,Quan Thanh Ward
+001,Quận Ba Đình,Ba Dinh District,00016,Phường Ngọc Hà,Ngoc Ha Ward
+001,Quận Ba Đình,Ba Dinh District,00019,Phường Điện Biên,Dien Bien Ward
+001,Quận Ba Đình,Ba Dinh District,00022,Phường Đội Cấn,Doi Can Ward
+001,Quận Ba Đình,Ba Dinh District,00025,Phường Ngọc Khánh,Ngoc Khanh Ward
+001,Quận Ba Đình,Ba Dinh District,00028,Phường Kim Mã,Kim Ma Ward
+001,Quận Ba Đình,Ba Dinh District,00031,Phường Giảng Võ,Giang Vo Ward
+001,Quận Ba Đình,Ba Dinh District,00034,Phường Thành Công,Thanh Cong Ward
+002,Quận Hoàn Kiếm,Hoan Kiem District,00037,Phường Phúc Tân,Phuc Tan Ward
+002,Quận Hoàn Kiếm,Hoan Kiem District,00040,Phường Đồng Xuân,Dong Xuan Ward
+002,Quận Hoàn Kiếm,Hoan Kiem District,00043,Phường Hàng Mã,Hang Ma Ward
+002,Quận Hoàn Kiếm,Hoan Kiem District,00046,Phường Hàng Buồm,Hang Buom Ward
+002,Quận Hoàn Kiếm,Hoan Kiem District,00049,Phường Hàng Đào,Hang Dao Ward
+002,Quận Hoàn Kiếm,Hoan Kiem District,00052,Phường Hàng Bồ,Hang Bo Ward
+002,Quận Hoàn Kiếm,Hoan Kiem District,00055,Phường Cửa Đông,Cua Dong Ward
+002,Quận Hoàn Kiếm,Hoan Kiem District,00058,Phường Lý Thái Tổ,Ly Thai To Ward
+002,Quận Hoàn Kiếm,Hoan Kiem District,00061,Phường Hàng Bạc,Hang Bac Ward
+002,Quận Hoàn Kiếm,Hoan Kiem District,00064,Phường Hàng Gai,Hang Gai Ward
+002,Quận Hoàn Kiếm,Hoan Kiem District,00067,Phường Chương Dương,Chuong Duong Ward
+002,Quận Hoàn Kiếm,Hoan Kiem District,00070,Phường Hàng Trống,Hang Trong Ward
+002,Quận Hoàn Kiếm,Hoan Kiem District,00073,Phường Cửa Nam,Cua Nam Ward
+002,Quận Hoàn Kiếm,Hoan Kiem District,00076,Phường Hàng Bông,Hang Bong Ward
+002,Quận Hoàn Kiếm,Hoan Kiem District,00079,Phường Tràng Tiền,Trang Tien Ward
+002,Quận Hoàn Kiếm,Hoan Kiem District,00082,Phường Trần Hưng Đạo,Tran Hung Dao Ward
+002,Quận Hoàn Kiếm,Hoan Kiem District,00085,Phường Phan Chu Trinh,Phan Chu Trinh Ward
+002,Quận Hoàn Kiếm,Hoan Kiem District,00088,Phường Hàng Bài,Hang Bai Ward
+003,Quận Tây Hồ,Tay Ho District,00091,Phường Phú Thượng,Phu Thuong Ward
+003,Quận Tây Hồ,Tay Ho District,00094,Phường Nhật Tân,Nhat Tan Ward
+003,Quận Tây Hồ,Tay Ho District,00097,Phường Tứ Liên,Tu Lien Ward
+003,Quận Tây Hồ,Tay Ho District,00100,Phường Quảng An,Quang An Ward
+003,Quận Tây Hồ,Tay Ho District,00103,Phường Xuân La,Xuan La Ward
+003,Quận Tây Hồ,Tay Ho District,00106,Phường Yên Phụ,Yen Phu Ward
+003,Quận Tây Hồ,Tay Ho District,00109,Phường Bưởi,Buoi Ward
+003,Quận Tây Hồ,Tay Ho District,00112,Phường Thụy Khuê,Thuy Khue Ward
+004,Quận Long Biên,Long Bien District,00115,Phường Thượng Thanh,Thuong Thanh Ward
+004,Quận Long Biên,Long Bien District,00118,Phường Ngọc Thụy,Ngoc Thuy Ward
+004,Quận Long Biên,Long Bien District,00121,Phường Giang Biên,Giang Bien Ward
+004,Quận Long Biên,Long Bien District,00124,Phường Đức Giang,Duc Giang Ward
+004,Quận Long Biên,Long Bien District,00127,Phường Việt Hưng,Viet Hung Ward
+004,Quận Long Biên,Long Bien District,00130,Phường Gia Thụy,Gia Thuy Ward
+004,Quận Long Biên,Long Bien District,00133,Phường Ngọc Lâm,Ngoc Lam Ward
+004,Quận Long Biên,Long Bien District,00136,Phường Phúc Lợi,Phuc Loi Ward
+004,Quận Long Biên,Long Bien District,00139,Phường Bồ Đề,Bo De Ward
+004,Quận Long Biên,Long Bien District,00142,Phường Sài Đồng,Sai Dong Ward
+004,Quận Long Biên,Long Bien District,00145,Phường Long Biên,Long Bien Ward
+004,Quận Long Biên,Long Bien District,00148,Phường Thạch Bàn,Thach Ban Ward
+004,Quận Long Biên,Long Bien District,00151,Phường Phúc Đồng,Phuc Dong Ward
+004,Quận Long Biên,Long Bien District,00154,Phường Cự Khối,Cu Khoi Ward
+005,Quận Cầu Giấy,Cau Giay District,00157,Phường Nghĩa Đô,Nghia Do Ward
+005,Quận Cầu Giấy,Cau Giay District,00160,Phường Nghĩa Tân,Nghia Tan Ward
+005,Quận Cầu Giấy,Cau Giay District,00163,Phường Mai Dịch,Mai Dich Ward
+005,Quận Cầu Giấy,Cau Giay District,00166,Phường Dịch Vọng,Dich Vong Ward
+005,Quận Cầu Giấy,Cau Giay District,00167,Phường Dịch Vọng Hậu,Dich Vong Hau Ward
+005,Quận Cầu Giấy,Cau Giay District,00169,Phường Quan Hoa,Quan Hoa Ward
+005,Quận Cầu Giấy,Cau Giay District,00172,Phường Yên Hoà,Yen Hoa Ward
+005,Quận Cầu Giấy,Cau Giay District,00175,Phường Trung Hoà,Trung Hoa Ward
+006,Quận Đống Đa,Dong Da District,00178,Phường Cát Linh,Cat Linh Ward
+006,Quận Đống Đa,Dong Da District,00181,Phường Văn Miếu,Van Mieu Ward
+006,Quận Đống Đa,Dong Da District,00184,Phường Quốc Tử Giám,Quoc Tu Giam Ward
+006,Quận Đống Đa,Dong Da District,00187,Phường Láng Thượng,Lang Thuong Ward
+006,Quận Đống Đa,Dong Da District,00190,Phường Ô Chợ Dừa,O Cho Dua Ward
+006,Quận Đống Đa,Dong Da District,00193,Phường Văn Chương,Van Chuong Ward
+006,Quận Đống Đa,Dong Da District,00196,Phường Hàng Bột,Hang Bot Ward
+006,Quận Đống Đa,Dong Da District,00199,Phường Láng Hạ,Lang Ha Ward
+006,Quận Đống Đa,Dong Da District,00202,Phường Khâm Thiên,Kham Thien Ward
+006,Quận Đống Đa,Dong Da District,00205,Phường Thổ Quan,Tho Quan Ward
+006,Quận Đống Đa,Dong Da District,00208,Phường Nam Đồng,Nam Dong Ward
+006,Quận Đống Đa,Dong Da District,00211,Phường Trung Phụng,Trung Phung Ward
+006,Quận Đống Đa,Dong Da District,00214,Phường Quang Trung,Quang Trung Ward
+006,Quận Đống Đa,Dong Da District,00217,Phường Trung Liệt,Trung Liet Ward
+006,Quận Đống Đa,Dong Da District,00220,Phường Phương Liên,Phuong Lien Ward
+006,Quận Đống Đa,Dong Da District,00223,Phường Thịnh Quang,Thinh Quang Ward
+006,Quận Đống Đa,Dong Da District,00226,Phường Trung Tự,Trung Tu Ward
+006,Quận Đống Đa,Dong Da District,00229,Phường Kim Liên,Kim Lien Ward
+006,Quận Đống Đa,Dong Da District,00232,Phường Phương Mai,Phuong Mai Ward
+006,Quận Đống Đa,Dong Da District,00235,Phường Ngã Tư Sở,Nga Tu So Ward
+006,Quận Đống Đa,Dong Da District,00238,Phường Khương Thượng,Khuong Thuong Ward
+007,Quận Hai Bà Trưng,Hai Ba Trung District,00241,Phường Nguyễn Du,Nguyen Du Ward
+007,Quận Hai Bà Trưng,Hai Ba Trung District,00244,Phường Bạch Đằng,Bach Dang Ward
+007,Quận Hai Bà Trưng,Hai Ba Trung District,00247,Phường Phạm Đình Hổ,Pham Dinh Ho Ward
+007,Quận Hai Bà Trưng,Hai Ba Trung District,00256,Phường Lê Đại Hành,Le Dai Hanh Ward
+007,Quận Hai Bà Trưng,Hai Ba Trung District,00259,Phường Đồng Nhân,Dong Nhan Ward
+007,Quận Hai Bà Trưng,Hai Ba Trung District,00262,Phường Phố Huế,Pho Hue Ward
+007,Quận Hai Bà Trưng,Hai Ba Trung District,00265,Phường Đống Mác,Dong Mac Ward
+007,Quận Hai Bà Trưng,Hai Ba Trung District,00268,Phường Thanh Lương,Thanh Luong Ward
+007,Quận Hai Bà Trưng,Hai Ba Trung District,00271,Phường Thanh Nhàn,Thanh Nhan Ward
+007,Quận Hai Bà Trưng,Hai Ba Trung District,00274,Phường Cầu Dền,Cau Den Ward
+007,Quận Hai Bà Trưng,Hai Ba Trung District,00277,Phường Bách Khoa,Bach Khoa Ward
+007,Quận Hai Bà Trưng,Hai Ba Trung District,00280,Phường Đồng Tâm,Dong Tam Ward
+007,Quận Hai Bà Trưng,Hai Ba Trung District,00283,Phường Vĩnh Tuy,Vinh Tuy Ward
+007,Quận Hai Bà Trưng,Hai Ba Trung District,00286,Phường Bạch Mai,Bach Mai Ward
+007,Quận Hai Bà Trưng,Hai Ba Trung District,00289,Phường Quỳnh Mai,Quynh Mai Ward
+007,Quận Hai Bà Trưng,Hai Ba Trung District,00292,Phường Quỳnh Lôi,Quynh Loi Ward
+007,Quận Hai Bà Trưng,Hai Ba Trung District,00295,Phường Minh Khai,Minh Khai Ward
+007,Quận Hai Bà Trưng,Hai Ba Trung District,00298,Phường Trương Định,Truong Dinh Ward
+008,Quận Hoàng Mai,Hoang Mai District,00301,Phường Thanh Trì,Thanh Tri Ward
+008,Quận Hoàng Mai,Hoang Mai District,00304,Phường Vĩnh Hưng,Vinh Hung Ward
+008,Quận Hoàng Mai,Hoang Mai District,00307,Phường Định Công,Dinh Cong Ward
+008,Quận Hoàng Mai,Hoang Mai District,00310,Phường Mai Động,Mai Dong Ward
+008,Quận Hoàng Mai,Hoang Mai District,00313,Phường Tương Mai,Tuong Mai Ward
+008,Quận Hoàng Mai,Hoang Mai District,00316,Phường Đại Kim,Dai Kim Ward
+008,Quận Hoàng Mai,Hoang Mai District,00319,Phường Tân Mai,Tan Mai Ward
+008,Quận Hoàng Mai,Hoang Mai District,00322,Phường Hoàng Văn Thụ,Hoang Van Thu Ward
+008,Quận Hoàng Mai,Hoang Mai District,00325,Phường Giáp Bát,Giap Bat Ward
+008,Quận Hoàng Mai,Hoang Mai District,00328,Phường Lĩnh Nam,Linh Nam Ward
+008,Quận Hoàng Mai,Hoang Mai District,00331,Phường Thịnh Liệt,Thinh Liet Ward
+008,Quận Hoàng Mai,Hoang Mai District,00334,Phường Trần Phú,Tran Phu Ward
+008,Quận Hoàng Mai,Hoang Mai District,00337,Phường Hoàng Liệt,Hoang Liet Ward
+008,Quận Hoàng Mai,Hoang Mai District,00340,Phường Yên Sở,Yen So Ward
+009,Quận Thanh Xuân,Thanh Xuan District,00343,Phường Nhân Chính,Nhan Chinh Ward
+009,Quận Thanh Xuân,Thanh Xuan District,00346,Phường Thượng Đình,Thuong Dinh Ward
+009,Quận Thanh Xuân,Thanh Xuan District,00349,Phường Khương Trung,Khuong Trung Ward
+009,Quận Thanh Xuân,Thanh Xuan District,00352,Phường Khương Mai,Khuong Mai Ward
+009,Quận Thanh Xuân,Thanh Xuan District,00355,Phường Thanh Xuân Trung,Thanh Xuan Trung Ward
+009,Quận Thanh Xuân,Thanh Xuan District,00358,Phường Phương Liệt,Phuong Liet Ward
+009,Quận Thanh Xuân,Thanh Xuan District,00361,Phường Hạ Đình,Ha Dinh Ward
+009,Quận Thanh Xuân,Thanh Xuan District,00364,Phường Khương Đình,Khuong Dinh Ward
+009,Quận Thanh Xuân,Thanh Xuan District,00367,Phường Thanh Xuân Bắc,Thanh Xuan Bac Ward
+009,Quận Thanh Xuân,Thanh Xuan District,00370,Phường Thanh Xuân Nam,Thanh Xuan Nam Ward
+009,Quận Thanh Xuân,Thanh Xuan District,00373,Phường Kim Giang,Kim Giang Ward
+016,Huyện Sóc Sơn,Soc Son District,00376,Thị trấn Sóc Sơn,Soc Son Township
+016,Huyện Sóc Sơn,Soc Son District,00379,Xã Bắc Sơn,Bac Son Commune
+016,Huyện Sóc Sơn,Soc Son District,00382,Xã Minh Trí,Minh Tri Commune
+016,Huyện Sóc Sơn,Soc Son District,00385,Xã Hồng Kỳ,Hong Ky Commune
+016,Huyện Sóc Sơn,Soc Son District,00388,Xã Nam Sơn,Nam Son Commune
+016,Huyện Sóc Sơn,Soc Son District,00391,Xã Trung Giã,Trung Gia Commune
+016,Huyện Sóc Sơn,Soc Son District,00394,Xã Tân Hưng,Tan Hung Commune
+016,Huyện Sóc Sơn,Soc Son District,00397,Xã Minh Phú,Minh Phu Commune
+016,Huyện Sóc Sơn,Soc Son District,00400,Xã Phù Linh,Phu Linh Commune
+016,Huyện Sóc Sơn,Soc Son District,00403,Xã Bắc Phú,Bac Phu Commune
+016,Huyện Sóc Sơn,Soc Son District,00406,Xã Tân Minh,Tan Minh Commune
+016,Huyện Sóc Sơn,Soc Son District,00409,Xã Quang Tiến,Quang Tien Commune
+016,Huyện Sóc Sơn,Soc Son District,00412,Xã Hiền Ninh,Hien Ninh Commune
+016,Huyện Sóc Sơn,Soc Son District,00415,Xã Tân Dân,Tan Dan Commune
+016,Huyện Sóc Sơn,Soc Son District,00418,Xã Tiên Dược,Tien Duoc Commune
+016,Huyện Sóc Sơn,Soc Son District,00421,Xã Việt Long,Viet Long Commune
+016,Huyện Sóc Sơn,Soc Son District,00424,Xã Xuân Giang,Xuan Giang Commune
+016,Huyện Sóc Sơn,Soc Son District,00427,Xã Mai Đình,Mai Dinh Commune
+016,Huyện Sóc Sơn,Soc Son District,00430,Xã Đức Hoà,Duc Hoa Commune
+016,Huyện Sóc Sơn,Soc Son District,00433,Xã Thanh Xuân,Thanh Xuan Commune
+016,Huyện Sóc Sơn,Soc Son District,00436,Xã Đông Xuân,Dong Xuan Commune
+016,Huyện Sóc Sơn,Soc Son District,00439,Xã Kim Lũ,Kim Lu Commune
+016,Huyện Sóc Sơn,Soc Son District,00442,Xã Phú Cường,Phu Cuong Commune
+016,Huyện Sóc Sơn,Soc Son District,00445,Xã Phú Minh,Phu Minh Commune
+016,Huyện Sóc Sơn,Soc Son District,00448,Xã Phù Lỗ,Phu Lo Commune
+016,Huyện Sóc Sơn,Soc Son District,00451,Xã Xuân Thu,Xuan Thu Commune
+017,Huyện Đông Anh,Dong Anh District,00454,Thị trấn Đông Anh,Dong Anh Township
+017,Huyện Đông Anh,Dong Anh District,00457,Xã Xuân Nộn,Xuan Non Commune
+017,Huyện Đông Anh,Dong Anh District,00460,Xã Thuỵ Lâm,Thuy Lam Commune
+017,Huyện Đông Anh,Dong Anh District,00463,Xã Bắc Hồng,Bac Hong Commune
+017,Huyện Đông Anh,Dong Anh District,00466,Xã Nguyên Khê,Nguyen Khe Commune
+017,Huyện Đông Anh,Dong Anh District,00469,Xã Nam Hồng,Nam Hong Commune
+017,Huyện Đông Anh,Dong Anh District,00472,Xã Tiên Dương,Tien Duong Commune
+017,Huyện Đông Anh,Dong Anh District,00475,Xã Vân Hà,Van Ha Commune
+017,Huyện Đông Anh,Dong Anh District,00478,Xã Uy Nỗ,Uy No Commune
+017,Huyện Đông Anh,Dong Anh District,00481,Xã Vân Nội,Van Noi Commune
+017,Huyện Đông Anh,Dong Anh District,00484,Xã Liên Hà,Lien Ha Commune
+017,Huyện Đông Anh,Dong Anh District,00487,Xã Việt Hùng,Viet Hung Commune
+017,Huyện Đông Anh,Dong Anh District,00490,Xã Kim Nỗ,Kim No Commune
+017,Huyện Đông Anh,Dong Anh District,00493,Xã Kim Chung,Kim Chung Commune
+017,Huyện Đông Anh,Dong Anh District,00496,Xã Dục Tú,Duc Tu Commune
+017,Huyện Đông Anh,Dong Anh District,00499,Xã Đại Mạch,Dai Mach Commune
+017,Huyện Đông Anh,Dong Anh District,00502,Xã Vĩnh Ngọc,Vinh Ngoc Commune
+017,Huyện Đông Anh,Dong Anh District,00505,Xã Cổ Loa,Co Loa Commune
+017,Huyện Đông Anh,Dong Anh District,00508,Xã Hải Bối,Hai Boi Commune
+017,Huyện Đông Anh,Dong Anh District,00511,Xã Xuân Canh,Xuan Canh Commune
+017,Huyện Đông Anh,Dong Anh District,00514,Xã Võng La,Vong La Commune
+017,Huyện Đông Anh,Dong Anh District,00517,Xã Tàm Xá,Tam Xa Commune
+017,Huyện Đông Anh,Dong Anh District,00520,Xã Mai Lâm,Mai Lam Commune
+017,Huyện Đông Anh,Dong Anh District,00523,Xã Đông Hội,Dong Hoi Commune
+018,Huyện Gia Lâm,Gia Lam District,00526,Thị trấn Yên Viên,Yen Vien Township
+018,Huyện Gia Lâm,Gia Lam District,00529,Xã Yên Thường,Yen Thuong Commune
+018,Huyện Gia Lâm,Gia Lam District,00532,Xã Yên Viên,Yen Vien Commune
+018,Huyện Gia Lâm,Gia Lam District,00535,Xã Ninh Hiệp,Ninh Hiep Commune
+018,Huyện Gia Lâm,Gia Lam District,00538,Xã Đình Xuyên,Dinh Xuyen Commune
+018,Huyện Gia Lâm,Gia Lam District,00541,Xã Dương Hà,Duong Ha Commune
+018,Huyện Gia Lâm,Gia Lam District,00544,Xã Phù Đổng,Phu Dong Commune
+018,Huyện Gia Lâm,Gia Lam District,00547,Xã Trung Mầu,Trung Mau Commune
+018,Huyện Gia Lâm,Gia Lam District,00550,Xã Lệ Chi,Le Chi Commune
+018,Huyện Gia Lâm,Gia Lam District,00553,Xã Cổ Bi,Co Bi Commune
+018,Huyện Gia Lâm,Gia Lam District,00556,Xã Đặng Xá,Dang Xa Commune
+018,Huyện Gia Lâm,Gia Lam District,00559,Xã Phú Thị,Phu Thi Commune
+018,Huyện Gia Lâm,Gia Lam District,00562,Xã Kim Sơn,Kim Son Commune
+018,Huyện Gia Lâm,Gia Lam District,00565,Thị trấn Trâu Quỳ,Trau Quy Township
+018,Huyện Gia Lâm,Gia Lam District,00568,Xã Dương Quang,Duong Quang Commune
+018,Huyện Gia Lâm,Gia Lam District,00571,Xã Dương Xá,Duong Xa Commune
+018,Huyện Gia Lâm,Gia Lam District,00574,Xã Đông Dư,Dong Du Commune
+018,Huyện Gia Lâm,Gia Lam District,00577,Xã Đa Tốn,Da Ton Commune
+018,Huyện Gia Lâm,Gia Lam District,00580,Xã Kiêu Kỵ,Kieu Ky Commune
+018,Huyện Gia Lâm,Gia Lam District,00583,Xã Bát Tràng,Bat Trang Commune
+018,Huyện Gia Lâm,Gia Lam District,00586,Xã Kim Lan,Kim Lan Commune
+018,Huyện Gia Lâm,Gia Lam District,00589,Xã Văn Đức,Van Duc Commune
+019,Quận Nam Từ Liêm,Nam Tu Liem District,00592,Phường Cầu Diễn,Cau Dien Ward
+021,Quận Bắc Từ Liêm,Bac Tu Liem District,00595,Phường Thượng Cát,Thuong Cat Ward
+021,Quận Bắc Từ Liêm,Bac Tu Liem District,00598,Phường Liên Mạc,Lien Mac Ward
+021,Quận Bắc Từ Liêm,Bac Tu Liem District,00601,Phường Đông Ngạc,Dong Ngac Ward
+021,Quận Bắc Từ Liêm,Bac Tu Liem District,00602,Phường Đức Thắng,Duc Thang Ward
+021,Quận Bắc Từ Liêm,Bac Tu Liem District,00604,Phường Thụy Phương,Thuy Phuong Ward
+021,Quận Bắc Từ Liêm,Bac Tu Liem District,00607,Phường Tây Tựu,Tay Tuu Ward
+021,Quận Bắc Từ Liêm,Bac Tu Liem District,00610,Phường Xuân Đỉnh,Xuan Dinh Ward
+021,Quận Bắc Từ Liêm,Bac Tu Liem District,00611,Phường Xuân Tảo,Xuan Tao Ward
+021,Quận Bắc Từ Liêm,Bac Tu Liem District,00613,Phường Minh Khai,Minh Khai Ward
+021,Quận Bắc Từ Liêm,Bac Tu Liem District,00616,Phường Cổ Nhuế 1,Co Nhue 1 Ward
+021,Quận Bắc Từ Liêm,Bac Tu Liem District,00617,Phường Cổ Nhuế 2,Co Nhue 2 Ward
+021,Quận Bắc Từ Liêm,Bac Tu Liem District,00619,Phường Phú Diễn,Phu Dien Ward
+021,Quận Bắc Từ Liêm,Bac Tu Liem District,00620,Phường Phúc Diễn,Phuc Dien Ward
+019,Quận Nam Từ Liêm,Nam Tu Liem District,00622,Phường Xuân Phương,Xuan Phuong Ward
+019,Quận Nam Từ Liêm,Nam Tu Liem District,00623,Phường Phương Canh,Phuong Canh Ward
+019,Quận Nam Từ Liêm,Nam Tu Liem District,00625,Phường Mỹ Đình 1,My Dinh 1 Ward
+019,Quận Nam Từ Liêm,Nam Tu Liem District,00626,Phường Mỹ Đình 2,My Dinh 2 Ward
+019,Quận Nam Từ Liêm,Nam Tu Liem District,00628,Phường Tây Mỗ,Tay Mo Ward
+019,Quận Nam Từ Liêm,Nam Tu Liem District,00631,Phường Mễ Trì,Me Tri Ward
+019,Quận Nam Từ Liêm,Nam Tu Liem District,00632,Phường Phú Đô,Phu Do Ward
+019,Quận Nam Từ Liêm,Nam Tu Liem District,00634,Phường Đại Mỗ,Dai Mo Ward
+019,Quận Nam Từ Liêm,Nam Tu Liem District,00637,Phường Trung Văn,Trung Van Ward
+020,Huyện Thanh Trì,Thanh Tri District,00640,Thị trấn Văn Điển,Van Dien Township
+020,Huyện Thanh Trì,Thanh Tri District,00643,Xã Tân Triều,Tan Trieu Commune
+020,Huyện Thanh Trì,Thanh Tri District,00646,Xã Thanh Liệt,Thanh Liet Commune
+020,Huyện Thanh Trì,Thanh Tri District,00649,Xã Tả Thanh Oai,Ta Thanh Oai Commune
+020,Huyện Thanh Trì,Thanh Tri District,00652,Xã Hữu Hoà,Huu Hoa Commune
+020,Huyện Thanh Trì,Thanh Tri District,00655,Xã Tam Hiệp,Tam Hiep Commune
+020,Huyện Thanh Trì,Thanh Tri District,00658,Xã Tứ Hiệp,Tu Hiep Commune
+020,Huyện Thanh Trì,Thanh Tri District,00661,Xã Yên Mỹ,Yen My Commune
+020,Huyện Thanh Trì,Thanh Tri District,00664,Xã Vĩnh Quỳnh,Vinh Quynh Commune
+020,Huyện Thanh Trì,Thanh Tri District,00667,Xã Ngũ Hiệp,Ngu Hiep Commune
+020,Huyện Thanh Trì,Thanh Tri District,00670,Xã Duyên Hà,Duyen Ha Commune
+020,Huyện Thanh Trì,Thanh Tri District,00673,Xã Ngọc Hồi,Ngoc Hoi Commune
+020,Huyện Thanh Trì,Thanh Tri District,00676,Xã Vạn Phúc,Van Phuc Commune
+020,Huyện Thanh Trì,Thanh Tri District,00679,Xã Đại áng,Dai ang Commune
+020,Huyện Thanh Trì,Thanh Tri District,00682,Xã Liên Ninh,Lien Ninh Commune
+020,Huyện Thanh Trì,Thanh Tri District,00685,Xã Đông Mỹ,Dong My Commune
+276,Huyện Thạch Thất,Thach That District,04927,Xã Yên Trung,Yen Trung Commune
+276,Huyện Thạch Thất,Thach That District,04930,Xã Yên Bình,Yen Binh Commune
+276,Huyện Thạch Thất,Thach That District,04936,Xã Tiến Xuân,Tien Xuan Commune
+275,Huyện Quốc Oai,Quoc Oai District,04939,Xã Đông Xuân,Dong Xuan Commune
+250,Huyện Mê Linh,Me Linh District,08973,Thị trấn Chi Đông,Chi Dong Township
+250,Huyện Mê Linh,Me Linh District,08974,Xã Đại Thịnh,Dai Thinh Commune
+250,Huyện Mê Linh,Me Linh District,08977,Xã Kim Hoa,Kim Hoa Commune
+250,Huyện Mê Linh,Me Linh District,08980,Xã Thạch Đà,Thach Da Commune
+250,Huyện Mê Linh,Me Linh District,08983,Xã Tiến Thắng,Tien Thang Commune
+250,Huyện Mê Linh,Me Linh District,08986,Xã Tự Lập,Tu Lap Commune
+250,Huyện Mê Linh,Me Linh District,08989,Thị trấn Quang Minh,Quang Minh Township
+250,Huyện Mê Linh,Me Linh District,08992,Xã Thanh Lâm,Thanh Lam Commune
+250,Huyện Mê Linh,Me Linh District,08995,Xã Tam Đồng,Tam Dong Commune
+250,Huyện Mê Linh,Me Linh District,08998,Xã Liên Mạc,Lien Mac Commune
+250,Huyện Mê Linh,Me Linh District,09001,Xã Vạn Yên,Van Yen Commune
+250,Huyện Mê Linh,Me Linh District,09004,Xã Chu Phan,Chu Phan Commune
+250,Huyện Mê Linh,Me Linh District,09007,Xã Tiến Thịnh,Tien Thinh Commune
+250,Huyện Mê Linh,Me Linh District,09010,Xã Mê Linh,Me Linh Commune
+250,Huyện Mê Linh,Me Linh District,09013,Xã Văn Khê,Van Khe Commune
+250,Huyện Mê Linh,Me Linh District,09016,Xã Hoàng Kim,Hoang Kim Commune
+250,Huyện Mê Linh,Me Linh District,09019,Xã Tiền Phong,Tien Phong Commune
+250,Huyện Mê Linh,Me Linh District,09022,Xã Tráng Việt,Trang Viet Commune
+268,Quận Hà Đông,Ha Dong District,09538,Phường Nguyễn Trãi,Nguyen Trai Ward
+268,Quận Hà Đông,Ha Dong District,09541,Phường Mộ Lao,Mo Lao Ward
+268,Quận Hà Đông,Ha Dong District,09542,Phường Văn Quán,Van Quan Ward
+268,Quận Hà Đông,Ha Dong District,09544,Phường Vạn Phúc,Van Phuc Ward
+268,Quận Hà Đông,Ha Dong District,09547,Phường Yết Kiêu,Yet Kieu Ward
+268,Quận Hà Đông,Ha Dong District,09550,Phường Quang Trung,Quang Trung Ward
+268,Quận Hà Đông,Ha Dong District,09551,Phường La Khê,La Khe Ward
+268,Quận Hà Đông,Ha Dong District,09552,Phường Phú La,Phu La Ward
+268,Quận Hà Đông,Ha Dong District,09553,Phường Phúc La,Phuc La Ward
+268,Quận Hà Đông,Ha Dong District,09556,Phường Hà Cầu,Ha Cau Ward
+268,Quận Hà Đông,Ha Dong District,09562,Phường Yên Nghĩa,Yen Nghia Ward
+268,Quận Hà Đông,Ha Dong District,09565,Phường Kiến Hưng,Kien Hung Ward
+268,Quận Hà Đông,Ha Dong District,09568,Phường Phú Lãm,Phu Lam Ward
+268,Quận Hà Đông,Ha Dong District,09571,Phường Phú Lương,Phu Luong Ward
+269,Thị xã Sơn Tây,Son Tay Town,09574,Phường Lê Lợi,Le Loi Ward
+269,Thị xã Sơn Tây,Son Tay Town,09577,Phường Phú Thịnh,Phu Thinh Ward
+269,Thị xã Sơn Tây,Son Tay Town,09580,Phường Ngô Quyền,Ngo Quyen Ward
+269,Thị xã Sơn Tây,Son Tay Town,09583,Phường Quang Trung,Quang Trung Ward
+269,Thị xã Sơn Tây,Son Tay Town,09586,Phường Sơn Lộc,Son Loc Ward
+269,Thị xã Sơn Tây,Son Tay Town,09589,Phường Xuân Khanh,Xuan Khanh Ward
+269,Thị xã Sơn Tây,Son Tay Town,09592,Xã Đường Lâm,Duong Lam Commune
+269,Thị xã Sơn Tây,Son Tay Town,09595,Phường Viên Sơn,Vien Son Ward
+269,Thị xã Sơn Tây,Son Tay Town,09598,Xã Xuân Sơn,Xuan Son Commune
+269,Thị xã Sơn Tây,Son Tay Town,09601,Phường Trung Hưng,Trung Hung Ward
+269,Thị xã Sơn Tây,Son Tay Town,09604,Xã Thanh Mỹ,Thanh My Commune
+269,Thị xã Sơn Tây,Son Tay Town,09607,Phường Trung Sơn Trầm,Trung Son Tram Ward
+269,Thị xã Sơn Tây,Son Tay Town,09610,Xã Kim Sơn,Kim Son Commune
+269,Thị xã Sơn Tây,Son Tay Town,09613,Xã Sơn Đông,Son Dong Commune
+269,Thị xã Sơn Tây,Son Tay Town,09616,Xã Cổ Đông,Co Dong Commune
+271,Huyện Ba Vì,Ba Vi District,09619,Thị trấn Tây Đằng,Tay Dang Township
+271,Huyện Ba Vì,Ba Vi District,09625,Xã Phú Cường,Phu Cuong Commune
+271,Huyện Ba Vì,Ba Vi District,09628,Xã Cổ Đô,Co Do Commune
+271,Huyện Ba Vì,Ba Vi District,09631,Xã Tản Hồng,Tan Hong Commune
+271,Huyện Ba Vì,Ba Vi District,09634,Xã Vạn Thắng,Van Thang Commune
+271,Huyện Ba Vì,Ba Vi District,09637,Xã Châu Sơn,Chau Son Commune
+271,Huyện Ba Vì,Ba Vi District,09640,Xã Phong Vân,Phong Van Commune
+271,Huyện Ba Vì,Ba Vi District,09643,Xã Phú Đông,Phu Dong Commune
+271,Huyện Ba Vì,Ba Vi District,09646,Xã Phú Phương,Phu Phuong Commune
+271,Huyện Ba Vì,Ba Vi District,09649,Xã Phú Châu,Phu Chau Commune
+271,Huyện Ba Vì,Ba Vi District,09652,Xã Thái Hòa,Thai Hoa Commune
+271,Huyện Ba Vì,Ba Vi District,09655,Xã Đồng Thái,Dong Thai Commune
+271,Huyện Ba Vì,Ba Vi District,09658,Xã Phú Sơn,Phu Son Commune
+271,Huyện Ba Vì,Ba Vi District,09661,Xã Minh Châu,Minh Chau Commune
+271,Huyện Ba Vì,Ba Vi District,09664,Xã Vật Lại,Vat Lai Commune
+271,Huyện Ba Vì,Ba Vi District,09667,Xã Chu Minh,Chu Minh Commune
+271,Huyện Ba Vì,Ba Vi District,09670,Xã Tòng Bạt,Tong Bat Commune
+271,Huyện Ba Vì,Ba Vi District,09673,Xã Cẩm Lĩnh,Cam Linh Commune
+271,Huyện Ba Vì,Ba Vi District,09676,Xã Sơn Đà,Son Da Commune
+271,Huyện Ba Vì,Ba Vi District,09679,Xã Đông Quang,Dong Quang Commune
+271,Huyện Ba Vì,Ba Vi District,09682,Xã Tiên Phong,Tien Phong Commune
+271,Huyện Ba Vì,Ba Vi District,09685,Xã Thụy An,Thuy An Commune
+271,Huyện Ba Vì,Ba Vi District,09688,Xã Cam Thượng,Cam Thuong Commune
+271,Huyện Ba Vì,Ba Vi District,09691,Xã Thuần Mỹ,Thuan My Commune
+271,Huyện Ba Vì,Ba Vi District,09694,Xã Tản Lĩnh,Tan Linh Commune
+271,Huyện Ba Vì,Ba Vi District,09697,Xã Ba Trại,Ba Trai Commune
+271,Huyện Ba Vì,Ba Vi District,09700,Xã Minh Quang,Minh Quang Commune
+271,Huyện Ba Vì,Ba Vi District,09703,Xã Ba Vì,Ba Vi Commune
+271,Huyện Ba Vì,Ba Vi District,09706,Xã Vân Hòa,Van Hoa Commune
+271,Huyện Ba Vì,Ba Vi District,09709,Xã Yên Bài,Yen Bai Commune
+271,Huyện Ba Vì,Ba Vi District,09712,Xã Khánh Thượng,Khanh Thuong Commune
+272,Huyện Phúc Thọ,Phuc Tho District,09715,Thị trấn Phúc Thọ,Phuc Tho Township
+272,Huyện Phúc Thọ,Phuc Tho District,09718,Xã Vân Hà,Van Ha Commune
+272,Huyện Phúc Thọ,Phuc Tho District,09721,Xã Vân Phúc,Van Phuc Commune
+272,Huyện Phúc Thọ,Phuc Tho District,09724,Xã Vân Nam,Van Nam Commune
+272,Huyện Phúc Thọ,Phuc Tho District,09727,Xã Xuân Đình,Xuan Dinh Commune
+272,Huyện Phúc Thọ,Phuc Tho District,09733,Xã Sen Phương,Sen Phuong Commune
+272,Huyện Phúc Thọ,Phuc Tho District,09739,Xã Võng Xuyên,Vong Xuyen Commune
+272,Huyện Phúc Thọ,Phuc Tho District,09742,Xã Thọ Lộc,Tho Loc Commune
+272,Huyện Phúc Thọ,Phuc Tho District,09745,Xã Long Xuyên,Long Xuyen Commune
+272,Huyện Phúc Thọ,Phuc Tho District,09748,Xã Thượng Cốc,Thuong Coc Commune
+272,Huyện Phúc Thọ,Phuc Tho District,09751,Xã Hát Môn,Hat Mon Commune
+272,Huyện Phúc Thọ,Phuc Tho District,09754,Xã Tích Giang,Tich Giang Commune
+272,Huyện Phúc Thọ,Phuc Tho District,09757,Xã Thanh Đa,Thanh Da Commune
+272,Huyện Phúc Thọ,Phuc Tho District,09760,Xã Trạch Mỹ Lộc,Trach My Loc Commune
+272,Huyện Phúc Thọ,Phuc Tho District,09763,Xã Phúc Hòa,Phuc Hoa Commune
+272,Huyện Phúc Thọ,Phuc Tho District,09766,Xã Ngọc Tảo,Ngoc Tao Commune
+272,Huyện Phúc Thọ,Phuc Tho District,09769,Xã Phụng Thượng,Phung Thuong Commune
+272,Huyện Phúc Thọ,Phuc Tho District,09772,Xã Tam Thuấn,Tam Thuan Commune
+272,Huyện Phúc Thọ,Phuc Tho District,09775,Xã Tam Hiệp,Tam Hiep Commune
+272,Huyện Phúc Thọ,Phuc Tho District,09778,Xã Hiệp Thuận,Hiep Thuan Commune
+272,Huyện Phúc Thọ,Phuc Tho District,09781,Xã Liên Hiệp,Lien Hiep Commune
+273,Huyện Đan Phượng,Dan Phuong District,09784,Thị trấn Phùng,Phung Township
+273,Huyện Đan Phượng,Dan Phuong District,09787,Xã Trung Châu,Trung Chau Commune
+273,Huyện Đan Phượng,Dan Phuong District,09790,Xã Thọ An,Tho An Commune
+273,Huyện Đan Phượng,Dan Phuong District,09793,Xã Thọ Xuân,Tho Xuan Commune
+273,Huyện Đan Phượng,Dan Phuong District,09796,Xã Hồng Hà,Hong Ha Commune
+273,Huyện Đan Phượng,Dan Phuong District,09799,Xã Liên Hồng,Lien Hong Commune
+273,Huyện Đan Phượng,Dan Phuong District,09802,Xã Liên Hà,Lien Ha Commune
+273,Huyện Đan Phượng,Dan Phuong District,09805,Xã Hạ Mỗ,Ha Mo Commune
+273,Huyện Đan Phượng,Dan Phuong District,09808,Xã Liên Trung,Lien Trung Commune
+273,Huyện Đan Phượng,Dan Phuong District,09811,Xã Phương Đình,Phuong Dinh Commune
+273,Huyện Đan Phượng,Dan Phuong District,09814,Xã Thượng Mỗ,Thuong Mo Commune
+273,Huyện Đan Phượng,Dan Phuong District,09817,Xã Tân Hội,Tan Hoi Commune
+273,Huyện Đan Phượng,Dan Phuong District,09820,Xã Tân Lập,Tan Lap Commune
+273,Huyện Đan Phượng,Dan Phuong District,09823,Xã Đan Phượng,Dan Phuong Commune
+273,Huyện Đan Phượng,Dan Phuong District,09826,Xã Đồng Tháp,Dong Thap Commune
+273,Huyện Đan Phượng,Dan Phuong District,09829,Xã Song Phượng,Song Phuong Commune
+274,Huyện Hoài Đức,Hoai Duc District,09832,Thị trấn Trạm Trôi,Tram Troi Township
+274,Huyện Hoài Đức,Hoai Duc District,09835,Xã Đức Thượng,Duc Thuong Commune
+274,Huyện Hoài Đức,Hoai Duc District,09838,Xã Minh Khai,Minh Khai Commune
+274,Huyện Hoài Đức,Hoai Duc District,09841,Xã Dương Liễu,Duong Lieu Commune
+274,Huyện Hoài Đức,Hoai Duc District,09844,Xã Di Trạch,Di Trach Commune
+274,Huyện Hoài Đức,Hoai Duc District,09847,Xã Đức Giang,Duc Giang Commune
+274,Huyện Hoài Đức,Hoai Duc District,09850,Xã Cát Quế,Cat Que Commune
+274,Huyện Hoài Đức,Hoai Duc District,09853,Xã Kim Chung,Kim Chung Commune
+274,Huyện Hoài Đức,Hoai Duc District,09856,Xã Yên Sở,Yen So Commune
+274,Huyện Hoài Đức,Hoai Duc District,09859,Xã Sơn Đồng,Son Dong Commune
+274,Huyện Hoài Đức,Hoai Duc District,09862,Xã Vân Canh,Van Canh Commune
+274,Huyện Hoài Đức,Hoai Duc District,09865,Xã Đắc Sở,Dac So Commune
+274,Huyện Hoài Đức,Hoai Duc District,09868,Xã Lại Yên,Lai Yen Commune
+274,Huyện Hoài Đức,Hoai Duc District,09871,Xã Tiền Yên,Tien Yen Commune
+274,Huyện Hoài Đức,Hoai Duc District,09874,Xã Song Phương,Song Phuong Commune
+274,Huyện Hoài Đức,Hoai Duc District,09877,Xã An Khánh,An Khanh Commune
+274,Huyện Hoài Đức,Hoai Duc District,09880,Xã An Thượng,An Thuong Commune
+274,Huyện Hoài Đức,Hoai Duc District,09883,Xã Vân Côn,Van Con Commune
+268,Quận Hà Đông,Ha Dong District,09886,Phường Dương Nội,Duong Noi Ward
+274,Huyện Hoài Đức,Hoai Duc District,09889,Xã La Phù,La Phu Commune
+274,Huyện Hoài Đức,Hoai Duc District,09892,Xã Đông La,Dong La Commune
+275,Huyện Quốc Oai,Quoc Oai District,09895,Thị trấn Quốc Oai,Quoc Oai Township
+275,Huyện Quốc Oai,Quoc Oai District,09898,Xã Sài Sơn,Sai Son Commune
+275,Huyện Quốc Oai,Quoc Oai District,09901,Xã Phượng Cách,Phuong Cach Commune
+275,Huyện Quốc Oai,Quoc Oai District,09904,Xã Yên Sơn,Yen Son Commune
+275,Huyện Quốc Oai,Quoc Oai District,09907,Xã Ngọc Liệp,Ngoc Liep Commune
+275,Huyện Quốc Oai,Quoc Oai District,09910,Xã Ngọc Mỹ,Ngoc My Commune
+275,Huyện Quốc Oai,Quoc Oai District,09913,Xã Liệp Tuyết,Liep Tuyet Commune
+275,Huyện Quốc Oai,Quoc Oai District,09916,Xã Thạch Thán,Thach Than Commune
+275,Huyện Quốc Oai,Quoc Oai District,09919,Xã Đồng Quang,Dong Quang Commune
+275,Huyện Quốc Oai,Quoc Oai District,09922,Xã Phú Cát,Phu Cat Commune
+275,Huyện Quốc Oai,Quoc Oai District,09925,Xã Tuyết Nghĩa,Tuyet Nghia Commune
+275,Huyện Quốc Oai,Quoc Oai District,09928,Xã Nghĩa Hương,Nghia Huong Commune
+275,Huyện Quốc Oai,Quoc Oai District,09931,Xã Cộng Hòa,Cong Hoa Commune
+275,Huyện Quốc Oai,Quoc Oai District,09934,Xã Tân Phú,Tan Phu Commune
+275,Huyện Quốc Oai,Quoc Oai District,09937,Xã Đại Thành,Dai Thanh Commune
+275,Huyện Quốc Oai,Quoc Oai District,09940,Xã Phú Mãn,Phu Man Commune
+275,Huyện Quốc Oai,Quoc Oai District,09943,Xã Cấn Hữu,Can Huu Commune
+275,Huyện Quốc Oai,Quoc Oai District,09946,Xã Tân Hòa,Tan Hoa Commune
+275,Huyện Quốc Oai,Quoc Oai District,09949,Xã Hòa Thạch,Hoa Thach Commune
+275,Huyện Quốc Oai,Quoc Oai District,09952,Xã Đông Yên,Dong Yen Commune
+276,Huyện Thạch Thất,Thach That District,09955,Thị trấn Liên Quan,Lien Quan Township
+276,Huyện Thạch Thất,Thach That District,09958,Xã Đại Đồng,Dai Dong Commune
+276,Huyện Thạch Thất,Thach That District,09961,Xã Cẩm Yên,Cam Yen Commune
+276,Huyện Thạch Thất,Thach That District,09964,Xã Lại Thượng,Lai Thuong Commune
+276,Huyện Thạch Thất,Thach That District,09967,Xã Phú Kim,Phu Kim Commune
+276,Huyện Thạch Thất,Thach That District,09970,Xã Hương Ngải,Huong Ngai Commune
+276,Huyện Thạch Thất,Thach That District,09973,Xã Canh Nậu,Canh Nau Commune
+276,Huyện Thạch Thất,Thach That District,09976,Xã Kim Quan,Kim Quan Commune
+276,Huyện Thạch Thất,Thach That District,09979,Xã Dị Nậu,Di Nau Commune
+276,Huyện Thạch Thất,Thach That District,09982,Xã Bình Yên,Binh Yen Commune
+276,Huyện Thạch Thất,Thach That District,09985,Xã Chàng Sơn,Chang Son Commune
+276,Huyện Thạch Thất,Thach That District,09988,Xã Thạch Hoà,Thach Hoa Commune
+276,Huyện Thạch Thất,Thach That District,09991,Xã Cần Kiệm,Can Kiem Commune
+276,Huyện Thạch Thất,Thach That District,09994,Xã Hữu Bằng,Huu Bang Commune
+276,Huyện Thạch Thất,Thach That District,09997,Xã Phùng Xá,Phung Xa Commune
+276,Huyện Thạch Thất,Thach That District,10000,Xã Tân Xã,Tan Xa Commune
+276,Huyện Thạch Thất,Thach That District,10003,Xã Thạch Xá,Thach Xa Commune
+276,Huyện Thạch Thất,Thach That District,10006,Xã Bình Phú,Binh Phu Commune
+276,Huyện Thạch Thất,Thach That District,10009,Xã Hạ Bằng,Ha Bang Commune
+276,Huyện Thạch Thất,Thach That District,10012,Xã Đồng Trúc,Dong Truc Commune
+277,Huyện Chương Mỹ,Chuong My District,10015,Thị trấn Chúc Sơn,Chuc Son Township
+277,Huyện Chương Mỹ,Chuong My District,10018,Thị trấn Xuân Mai,Xuan Mai Township
+277,Huyện Chương Mỹ,Chuong My District,10021,Xã Phụng Châu,Phung Chau Commune
+277,Huyện Chương Mỹ,Chuong My District,10024,Xã Tiên Phương,Tien Phuong Commune
+277,Huyện Chương Mỹ,Chuong My District,10027,Xã Đông Sơn,Dong Son Commune
+277,Huyện Chương Mỹ,Chuong My District,10030,Xã Đông Phương Yên,Dong Phuong Yen Commune
+277,Huyện Chương Mỹ,Chuong My District,10033,Xã Phú Nghĩa,Phu Nghia Commune
+277,Huyện Chương Mỹ,Chuong My District,10039,Xã Trường Yên,Truong Yen Commune
+277,Huyện Chương Mỹ,Chuong My District,10042,Xã Ngọc Hòa,Ngoc Hoa Commune
+277,Huyện Chương Mỹ,Chuong My District,10045,Xã Thủy Xuân Tiên,Thuy Xuan Tien Commune
+277,Huyện Chương Mỹ,Chuong My District,10048,Xã Thanh Bình,Thanh Binh Commune
+277,Huyện Chương Mỹ,Chuong My District,10051,Xã Trung Hòa,Trung Hoa Commune
+277,Huyện Chương Mỹ,Chuong My District,10054,Xã Đại Yên,Dai Yen Commune
+277,Huyện Chương Mỹ,Chuong My District,10057,Xã Thụy Hương,Thuy Huong Commune
+277,Huyện Chương Mỹ,Chuong My District,10060,Xã Tốt Động,Tot Dong Commune
+277,Huyện Chương Mỹ,Chuong My District,10063,Xã Lam Điền,Lam Dien Commune
+277,Huyện Chương Mỹ,Chuong My District,10066,Xã Tân Tiến,Tan Tien Commune
+277,Huyện Chương Mỹ,Chuong My District,10069,Xã Nam Phương Tiến,Nam Phuong Tien Commune
+277,Huyện Chương Mỹ,Chuong My District,10072,Xã Hợp Đồng,Hop Dong Commune
+277,Huyện Chương Mỹ,Chuong My District,10075,Xã Hoàng Văn Thụ,Hoang Van Thu Commune
+277,Huyện Chương Mỹ,Chuong My District,10078,Xã Hoàng Diệu,Hoang Dieu Commune
+277,Huyện Chương Mỹ,Chuong My District,10081,Xã Hữu Văn,Huu Van Commune
+277,Huyện Chương Mỹ,Chuong My District,10084,Xã Quảng Bị,Quang Bi Commune
+277,Huyện Chương Mỹ,Chuong My District,10087,Xã Mỹ Lương,My Luong Commune
+277,Huyện Chương Mỹ,Chuong My District,10090,Xã Thượng Vực,Thuong Vuc Commune
+277,Huyện Chương Mỹ,Chuong My District,10093,Xã Hồng Phong,Hong Phong Commune
+277,Huyện Chương Mỹ,Chuong My District,10096,Xã Đồng Phú,Dong Phu Commune
+277,Huyện Chương Mỹ,Chuong My District,10099,Xã Trần Phú,Tran Phu Commune
+277,Huyện Chương Mỹ,Chuong My District,10102,Xã Văn Võ,Van Vo Commune
+277,Huyện Chương Mỹ,Chuong My District,10105,Xã Đồng Lạc,Dong Lac Commune
+277,Huyện Chương Mỹ,Chuong My District,10108,Xã Hòa Chính,Hoa Chinh Commune
+277,Huyện Chương Mỹ,Chuong My District,10111,Xã Phú Nam An,Phu Nam An Commune
+278,Huyện Thanh Oai,Thanh Oai District,10114,Thị trấn Kim Bài,Kim Bai Township
+268,Quận Hà Đông,Ha Dong District,10117,Phường Đồng Mai,Dong Mai Ward
+278,Huyện Thanh Oai,Thanh Oai District,10120,Xã Cự Khê,Cu Khe Commune
+268,Quận Hà Đông,Ha Dong District,10123,Phường Biên Giang,Bien Giang Ward
+278,Huyện Thanh Oai,Thanh Oai District,10126,Xã Bích Hòa,Bich Hoa Commune
+278,Huyện Thanh Oai,Thanh Oai District,10129,Xã Mỹ Hưng,My Hung Commune
+278,Huyện Thanh Oai,Thanh Oai District,10132,Xã Cao Viên,Cao Vien Commune
+278,Huyện Thanh Oai,Thanh Oai District,10135,Xã Bình Minh,Binh Minh Commune
+278,Huyện Thanh Oai,Thanh Oai District,10138,Xã Tam Hưng,Tam Hung Commune
+278,Huyện Thanh Oai,Thanh Oai District,10141,Xã Thanh Cao,Thanh Cao Commune
+278,Huyện Thanh Oai,Thanh Oai District,10144,Xã Thanh Thùy,Thanh Thuy Commune
+278,Huyện Thanh Oai,Thanh Oai District,10147,Xã Thanh Mai,Thanh Mai Commune
+278,Huyện Thanh Oai,Thanh Oai District,10150,Xã Thanh Văn,Thanh Van Commune
+278,Huyện Thanh Oai,Thanh Oai District,10153,Xã Đỗ Động,Do Dong Commune
+278,Huyện Thanh Oai,Thanh Oai District,10156,Xã Kim An,Kim An Commune
+278,Huyện Thanh Oai,Thanh Oai District,10159,Xã Kim Thư,Kim Thu Commune
+278,Huyện Thanh Oai,Thanh Oai District,10162,Xã Phương Trung,Phuong Trung Commune
+278,Huyện Thanh Oai,Thanh Oai District,10165,Xã Tân Ước,Tan Uoc Commune
+278,Huyện Thanh Oai,Thanh Oai District,10168,Xã Dân Hòa,Dan Hoa Commune
+278,Huyện Thanh Oai,Thanh Oai District,10171,Xã Liên Châu,Lien Chau Commune
+278,Huyện Thanh Oai,Thanh Oai District,10174,Xã Cao Dương,Cao Duong Commune
+278,Huyện Thanh Oai,Thanh Oai District,10177,Xã Xuân Dương,Xuan Duong Commune
+278,Huyện Thanh Oai,Thanh Oai District,10180,Xã Hồng Dương,Hong Duong Commune
+279,Huyện Thường Tín,Thuong Tin District,10183,Thị trấn Thường Tín,Thuong Tin Township
+279,Huyện Thường Tín,Thuong Tin District,10186,Xã Ninh Sở,Ninh So Commune
+279,Huyện Thường Tín,Thuong Tin District,10189,Xã Nhị Khê,Nhi Khe Commune
+279,Huyện Thường Tín,Thuong Tin District,10192,Xã Duyên Thái,Duyen Thai Commune
+279,Huyện Thường Tín,Thuong Tin District,10195,Xã Khánh Hà,Khanh Ha Commune
+279,Huyện Thường Tín,Thuong Tin District,10198,Xã Hòa Bình,Hoa Binh Commune
+279,Huyện Thường Tín,Thuong Tin District,10201,Xã Văn Bình,Van Binh Commune
+279,Huyện Thường Tín,Thuong Tin District,10204,Xã Hiền Giang,Hien Giang Commune
+279,Huyện Thường Tín,Thuong Tin District,10207,Xã Hồng Vân,Hong Van Commune
+279,Huyện Thường Tín,Thuong Tin District,10210,Xã Vân Tảo,Van Tao Commune
+279,Huyện Thường Tín,Thuong Tin District,10213,Xã Liên Phương,Lien Phuong Commune
+279,Huyện Thường Tín,Thuong Tin District,10216,Xã Văn Phú,Van Phu Commune
+279,Huyện Thường Tín,Thuong Tin District,10219,Xã Tự Nhiên,Tu Nhien Commune
+279,Huyện Thường Tín,Thuong Tin District,10222,Xã Tiền Phong,Tien Phong Commune
+279,Huyện Thường Tín,Thuong Tin District,10225,Xã Hà Hồi,Ha Hoi Commune
+279,Huyện Thường Tín,Thuong Tin District,10228,Xã Thư Phú,Thu Phu Commune
+279,Huyện Thường Tín,Thuong Tin District,10231,Xã Nguyễn Trãi,Nguyen Trai Commune
+279,Huyện Thường Tín,Thuong Tin District,10234,Xã Quất Động,Quat Dong Commune
+279,Huyện Thường Tín,Thuong Tin District,10237,Xã Chương Dương,Chuong Duong Commune
+279,Huyện Thường Tín,Thuong Tin District,10240,Xã Tân Minh,Tan Minh Commune
+279,Huyện Thường Tín,Thuong Tin District,10243,Xã Lê Lợi,Le Loi Commune
+279,Huyện Thường Tín,Thuong Tin District,10246,Xã Thắng Lợi,Thang Loi Commune
+279,Huyện Thường Tín,Thuong Tin District,10249,Xã Dũng Tiến,Dung Tien Commune
+279,Huyện Thường Tín,Thuong Tin District,10252,Xã Thống Nhất,Thong Nhat Commune
+279,Huyện Thường Tín,Thuong Tin District,10255,Xã Nghiêm Xuyên,Nghiem Xuyen Commune
+279,Huyện Thường Tín,Thuong Tin District,10258,Xã Tô Hiệu,To Hieu Commune
+279,Huyện Thường Tín,Thuong Tin District,10261,Xã Văn Tự,Van Tu Commune
+279,Huyện Thường Tín,Thuong Tin District,10264,Xã Vạn Điểm,Van Diem Commune
+279,Huyện Thường Tín,Thuong Tin District,10267,Xã Minh Cường,Minh Cuong Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10270,Thị trấn Phú Minh,Phu Minh Township
+280,Huyện Phú Xuyên,Phu Xuyen District,10273,Thị trấn Phú Xuyên,Phu Xuyen Township
+280,Huyện Phú Xuyên,Phu Xuyen District,10276,Xã Hồng Minh,Hong Minh Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10279,Xã Phượng Dực,Phuong Duc Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10282,Xã Nam Tiến,Nam Tien Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10288,Xã Tri Trung,Tri Trung Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10291,Xã Đại Thắng,Dai Thang Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10294,Xã Phú Túc,Phu Tuc Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10297,Xã Văn Hoàng,Van Hoang Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10300,Xã Hồng Thái,Hong Thai Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10303,Xã Hoàng Long,Hoang Long Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10306,Xã Quang Trung,Quang Trung Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10309,Xã Nam Phong,Nam Phong Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10312,Xã Nam Triều,Nam Trieu Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10315,Xã Tân Dân,Tan Dan Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10318,Xã Sơn Hà,Son Ha Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10321,Xã Chuyên Mỹ,Chuyen My Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10324,Xã Khai Thái,Khai Thai Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10327,Xã Phúc Tiến,Phuc Tien Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10330,Xã Vân Từ,Van Tu Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10333,Xã Tri Thủy,Tri Thuy Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10336,Xã Đại Xuyên,Dai Xuyen Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10339,Xã Phú Yên,Phu Yen Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10342,Xã Bạch Hạ,Bach Ha Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10345,Xã Quang Lãng,Quang Lang Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10348,Xã Châu Can,Chau Can Commune
+280,Huyện Phú Xuyên,Phu Xuyen District,10351,Xã Minh Tân,Minh Tan Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10354,Thị trấn Vân Đình,Van Dinh Township
+281,Huyện Ứng Hòa,Ung Hoa District,10357,Xã Viên An,Vien An Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10360,Xã Viên Nội,Vien Noi Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10363,Xã Hoa Sơn,Hoa Son Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10366,Xã Quảng Phú Cầu,Quang Phu Cau Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10369,Xã Trường Thịnh,Truong Thinh Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10372,Xã Cao Thành,Cao Thanh Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10375,Xã Liên Bạt,Lien Bat Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10378,Xã Sơn Công,Son Cong Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10381,Xã Đồng Tiến,Dong Tien Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10384,Xã Phương Tú,Phuong Tu Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10387,Xã Trung Tú,Trung Tu Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10390,Xã Đồng Tân,Dong Tan Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10393,Xã Tảo Dương Văn,Tao Duong Van Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10396,Xã Vạn Thái,Van Thai Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10399,Xã Minh Đức,Minh Duc Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10402,Xã Hòa Lâm,Hoa Lam Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10405,Xã Hòa Xá,Hoa Xa Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10408,Xã Trầm Lộng,Tram Long Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10411,Xã Kim Đường,Kim Duong Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10414,Xã Hòa Nam,Hoa Nam Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10417,Xã Hòa Phú,Hoa Phu Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10420,Xã Đội Bình,Doi Binh Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10423,Xã Đại Hùng,Dai Hung Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10426,Xã Đông Lỗ,Dong Lo Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10429,Xã Phù Lưu,Phu Luu Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10432,Xã Đại Cường,Dai Cuong Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10435,Xã Lưu Hoàng,Luu Hoang Commune
+281,Huyện Ứng Hòa,Ung Hoa District,10438,Xã Hồng Quang,Hong Quang Commune
+282,Huyện Mỹ Đức,My Duc District,10441,Thị trấn Đại Nghĩa,Dai Nghia Township
+282,Huyện Mỹ Đức,My Duc District,10444,Xã Đồng Tâm,Dong Tam Commune
+282,Huyện Mỹ Đức,My Duc District,10447,Xã Thượng Lâm,Thuong Lam Commune
+282,Huyện Mỹ Đức,My Duc District,10450,Xã Tuy Lai,Tuy Lai Commune
+282,Huyện Mỹ Đức,My Duc District,10453,Xã Phúc Lâm,Phuc Lam Commune
+282,Huyện Mỹ Đức,My Duc District,10456,Xã Mỹ Thành,My Thanh Commune
+282,Huyện Mỹ Đức,My Duc District,10459,Xã Bột Xuyên,Bot Xuyen Commune
+282,Huyện Mỹ Đức,My Duc District,10462,Xã An Mỹ,An My Commune
+282,Huyện Mỹ Đức,My Duc District,10465,Xã Hồng Sơn,Hong Son Commune
+282,Huyện Mỹ Đức,My Duc District,10468,Xã Lê Thanh,Le Thanh Commune
+282,Huyện Mỹ Đức,My Duc District,10471,Xã Xuy Xá,Xuy Xa Commune
+282,Huyện Mỹ Đức,My Duc District,10474,Xã Phùng Xá,Phung Xa Commune
+282,Huyện Mỹ Đức,My Duc District,10477,Xã Phù Lưu Tế,Phu Luu Te Commune
+282,Huyện Mỹ Đức,My Duc District,10480,Xã Đại Hưng,Dai Hung Commune
+282,Huyện Mỹ Đức,My Duc District,10483,Xã Vạn Kim,Van Kim Commune
+282,Huyện Mỹ Đức,My Duc District,10486,Xã Đốc Tín,Doc Tin Commune
+282,Huyện Mỹ Đức,My Duc District,10489,Xã Hương Sơn,Huong Son Commune
+282,Huyện Mỹ Đức,My Duc District,10492,Xã Hùng Tiến,Hung Tien Commune
+282,Huyện Mỹ Đức,My Duc District,10495,Xã An Tiến,An Tien Commune
+282,Huyện Mỹ Đức,My Duc District,10498,Xã Hợp Tiến,Hop Tien Commune
+282,Huyện Mỹ Đức,My Duc District,10501,Xã Hợp Thanh,Hop Thanh Commune
+282,Huyện Mỹ Đức,My Duc District,10504,Xã An Phú,An Phu Commune

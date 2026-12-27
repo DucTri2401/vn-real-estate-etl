@@ -34,15 +34,20 @@ def load(clean, engine):
             conn.execute(text(f"DELETE FROM {table}"))
 
     # 1. Các bảng danh mục
-    districts = load_lookup(engine, clean["district"].unique(), "districts", "district_id", "district_name")
+    (
+        clean[["district", "district_code"]].drop_duplicates()
+        .rename(columns={"district": "district_name"}).sort_values("district_name")
+        .to_sql("districts", engine, if_exists="append", index=False)
+    )
+    districts = pd.read_sql("SELECT district_id, district_name FROM districts", engine)
     house_types = load_lookup(engine, clean["house_type"].unique(), "house_types", "house_type_id", "house_type_name")
     legal_statuses = load_lookup(engine, clean["legal_status"].unique(), "legal_statuses", "legal_status_id", "legal_status_name")
 
     # 2. Bảng wards: cần district_id, nhận diện bằng cặp (quận, phường)
     wards_df = (
-        clean[["district", "ward"]].drop_duplicates()
+        clean[["district", "ward", "ward_code", "ward_match"]].drop_duplicates()
         .merge(districts, left_on="district", right_on="district_name")
-        .rename(columns={"ward": "ward_name"})[["ward_name", "district_id"]]
+        .rename(columns={"ward": "ward_name"})[["ward_name", "district_id", "ward_code", "ward_match"]]
     )
     wards_df.to_sql("wards", engine, if_exists="append", index=False)
     wards = pd.read_sql("SELECT ward_id, ward_name, district_id FROM wards", engine)
@@ -67,5 +72,8 @@ def load(clean, engine):
 
 
 if __name__ == "__main__":
-    clean = pd.read_csv("data/clean/housing_clean.csv", parse_dates=["posted_date"])
+    clean = pd.read_csv(
+        "data/clean/housing_clean.csv", parse_dates=["posted_date"],
+        dtype={"district_code": str, "ward_code": str},  # giữ số 0 ở đầu mã
+    )
     load(clean, get_engine())

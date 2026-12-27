@@ -10,13 +10,16 @@ DROP TABLE IF EXISTS legal_statuses;
 
 CREATE TABLE districts (
     district_id   INT AUTO_INCREMENT PRIMARY KEY,
-    district_name VARCHAR(100) NOT NULL UNIQUE
+    district_name VARCHAR(100) NOT NULL UNIQUE,
+    district_code CHAR(3) UNIQUE              -- mã chính thức, NULL nếu không khớp
 );
 
 CREATE TABLE wards (
     ward_id     INT AUTO_INCREMENT PRIMARY KEY,
     ward_name   VARCHAR(100) NOT NULL,
     district_id INT NOT NULL,
+    ward_code   CHAR(5),                      -- không UNIQUE: phường cũ dùng chung mã với phường mới
+    ward_match  VARCHAR(10) NOT NULL,         -- exact, merged, unmatched
     FOREIGN KEY (district_id) REFERENCES districts(district_id),
     UNIQUE (district_id, ward_name)
 );
