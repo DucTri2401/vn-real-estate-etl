@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/DucTri2401/vn-real-estate-etl/actions/workflows/tests.yml/badge.svg)](https://github.com/DucTri2401/vn-real-estate-etl/actions/workflows/tests.yml)
 
-An end-to-end ETL pipeline that cleans **82,497 raw Hanoi housing listings** (2019–2020), loads them into a normalized **MySQL** database, and explores prices with SQL and a **Streamlit** dashboard.
+An end-to-end data pipeline that cleans **82,497 raw Hanoi housing listings** (2019–2020), adds official ward codes from a second source, and serves them from a **MySQL** database with a **Streamlit** dashboard and a **BigQuery** star schema for analysis.
 
 ![Dashboard](docs/dashboard.png)
 
@@ -12,16 +12,58 @@ An end-to-end ETL pipeline that cleans **82,497 raw Hanoi housing listings** (20
 | --- | --- |
 | Raw listings | 82,497 rows × 13 columns |
 | Clean listings | **80,010 (97% kept)** |
-| Removed | 1,337 invalid/outlier prices · 1,055 duplicates · 69 missing address · 26 outlier areas |
-| Tests | Unit tests for every cleaning function + an end-to-end test for `transform()` |
-| Pipeline | One command: `python src/main.py` (re-runnable without duplicating data) |
+| Rejected | 2,487 rows, each saved with a reason: 1,337 price or house type · 1,055 duplicates · 69 missing address · 26 outlier areas |
+| Second source | Every listing has an official ward code: 79,889 matched by name, 121 through a table of merged wards |
+| Data quality | 17 automated checks in BigQuery, [PASS / WARN / FAIL report](docs/data_quality_report.md) |
+| Tests | 140 tests, run on every pull request with GitHub Actions |
+| Re-runnable | Every step replaces its output, so running it twice does not duplicate data |
 
-## Pipeline
+## Architecture
 
+```mermaid
+flowchart LR
+    subgraph sources [Sources]
+        kaggle[Kaggle CSV<br/>82,497 listings]
+        codes[Official ward codes<br/>579 Hanoi wards]
+    end
+    subgraph python [Python]
+        clean[Clean, reject<br/>and match codes]
+    end
+    subgraph bq [BigQuery]
+        raw[(re_raw)]
+        staging[(re_staging<br/>clean + rejected)]
+        mart[(re_mart<br/>star schema)]
+        checks{17 quality<br/>checks}
+    end
+    mysql[(MySQL<br/>5 tables)]
+    dashboard[Streamlit dashboard]
+    analysis[SQL analysis]
+    llm[LLM evaluation]
+
+    kaggle --> clean
+    codes --> clean
+    kaggle --> raw
+    clean --> staging
+    clean --> mysql
+    staging --> mart
+    raw -.-> checks
+    staging -.-> checks
+    mart -.-> checks
+    mysql --> dashboard
+    mart --> analysis
+    kaggle --> llm
 ```
-Kaggle CSV ──► transform.py ──► data/clean/*.csv ──► load.py ──► MySQL (5 tables) ──► analysis.sql / dashboard.py
- (Extract)      (Transform)                          (Load)
-```
+
+| Layer | Purpose |
+| --- | --- |
+| `re_raw` | Untouched copy of the source, all text. Any cleaned or rejected value can be compared with the original |
+| `re_staging` | Typed and cleaned listings, plus rejected rows with a reason |
+| `re_mart` | Star schema for analysis: one row per listing and four dimensions |
+| MySQL | Normalized tables behind the dashboard |
+
+At 80,000 rows MySQL alone would be enough. BigQuery is here to keep analysis separate from the application database, and to practice cloud warehousing.
+
+More: [data dictionary](docs/data_dictionary.md) · [runbook](docs/runbook.md) · [reference data](data/reference/README.md)
 
 ## Data cleaning decisions
 
@@ -53,7 +95,16 @@ Lower limit: 10 million VND/m² for all types (values below were junk such as `1
 - `Giấy tờ pháp lý` missing (35%) filled with `"Không rõ"` instead of dropping rows.
 - Bad values in secondary columns (e.g. 45-floor alley houses) are set to `NULL` rather than dropping the whole row; `"nhiều hơn 10"` is encoded as `11`.
 
-## Data model
+## Star schema (BigQuery)
+
+![Star schema tables and district prices in BigQuery](docs/bigquery_mart.png)
+
+- **Grain:** one row per listing in `fact_listing`. `raw_row` links back to the raw file.
+- **Dimensions:** `dim_location`, `dim_house_type`, `dim_legal_status`, `dim_date`.
+- **Keys** are hashes of the names, so they stay the same after every rebuild.
+- **Same results as MySQL:** the price queries in [`sql/bigquery/analysis.sql`](sql/bigquery/analysis.sql) give the same averages, for example 256.7 million VND/m² in Hoàn Kiếm.
+
+## Data model (MySQL)
 
 Three ward names exist in two different districts (*Phường Minh Khai, Phường Quang Trung, Xã Kim Chung*), so a ward is identified by **(district, ward)**, enforced with `UNIQUE (district_id, ward_name)`.
 
@@ -67,11 +118,14 @@ erDiagram
     districts {
         int district_id PK
         varchar district_name UK
+        char district_code UK
     }
     wards {
         int ward_id PK
         varchar ward_name
         int district_id FK
+        char ward_code
+        varchar ward_match
     }
     house_types {
         int house_type_id PK
@@ -120,24 +174,35 @@ Most of the LLM's gain is on judgment calls. On clear errors it was not measurab
 
 - **90% of listings were posted in June–July 2020**, so the data **cannot show price trends over time**.
 - Asking prices from listings, not transaction prices.
-- Administrative boundaries are from 2020, before Vietnam's 2025 reorganization.
+- Administrative boundaries are from 2020–2021, before Vietnam's 2025 reorganization.
+- One ward that was split in 2020 (43 listings) has an approximate code.
+- The source is a fixed file, so there is no scheduled run and no freshness check. Every load is a full reload.
+- BigQuery runs in the free sandbox: tables expire after 60 days and are rebuilt with two commands.
 
 ## Project structure
 
 ```
 ├── data/raw/            # Kaggle CSV (not committed)
-├── data/clean/          # cleaned CSV (not committed)
-├── docs/                # screenshots
+├── data/clean/          # clean and rejected CSV (not committed)
+├── data/reference/      # official ward codes and merged wards
+├── docs/                # data dictionary, runbook, quality report, screenshots
 ├── notebooks/01_explore.ipynb   # exploration & cleaning decisions
-├── sql/schema.sql       # 5-table schema
-├── sql/analysis.sql     # analysis queries
+├── sql/
+│   ├── schema.sql, analysis.sql      # MySQL tables and queries
+│   └── bigquery/                     # star schema and queries
 ├── llm_eval/            # LLM vs. rules evaluation
 ├── tests/               # pipeline tests
 └── src/
-    ├── transform.py     # cleaning functions
-    ├── load.py          # load into MySQL
-    ├── main.py          # run the full pipeline
-    └── dashboard.py     # Streamlit dashboard
+    ├── fetch_admin_units.py  # download official ward codes
+    ├── transform.py          # cleaning functions
+    ├── rejected.py           # reason for every rejected row
+    ├── admin_units.py        # match listings with ward codes
+    ├── load.py               # load into MySQL
+    ├── main.py               # run cleaning + MySQL load
+    ├── load_bigquery.py      # load raw and staging into BigQuery
+    ├── build_mart.py         # build the star schema
+    ├── check_quality.py      # data quality checks
+    └── dashboard.py          # Streamlit dashboard
 ```
 
 ## How to run
@@ -150,12 +215,22 @@ Most of the LLM's gain is on judgment calls. On clear errors it was not measurab
 6. Run pipeline: `python src/main.py`
 7. Dashboard: `streamlit run src/dashboard.py`
 
+BigQuery (optional, free sandbox):
+
+1. Create a Google Cloud project and set `BQ_PROJECT` in `.env`
+2. Install the [gcloud CLI](https://cloud.google.com/sdk/docs/install) and run `gcloud auth application-default login`. No key file is needed
+3. `python src/load_bigquery.py`
+4. `python src/build_mart.py`
+5. `python src/check_quality.py`
+
+If a step stops, see the [runbook](docs/runbook.md).
+
 ![Filtered dashboard](docs/dashboard_filtered.png)
 
 ## Tech stack
 
-Python · pandas · SQLAlchemy · PyMySQL · MySQL 8 · Streamlit · Altair
+Python · pandas · SQLAlchemy · MySQL 8 · BigQuery · Streamlit · Altair · pytest · GitHub Actions
 
 ## Credits
 
-Dataset: [Vietnam Housing Dataset (Hanoi)](https://www.kaggle.com/datasets/ladcva/vietnam-housing-dataset-hanoi) by Le Anh Duc, CC BY-NC-SA 4.0. Code: MIT.
+Dataset: [Vietnam Housing Dataset (Hanoi)](https://www.kaggle.com/datasets/ladcva/vietnam-housing-dataset-hanoi) by Le Anh Duc, CC BY-NC-SA 4.0. Ward codes: [vietnamese-provinces-database](https://github.com/thanglequoc/vietnamese-provinces-database), MIT. Code: MIT.
