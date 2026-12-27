@@ -16,14 +16,8 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.15"
-      # requirements.txt was frozen on Windows and includes Windows-only packages,
-      # so install only what the tests need, at the same pinned versions.
-      - name: Install test dependencies
-        run: |
-          grep -E "^(numpy|pandas|python-dotenv|requests|pytest)==" requirements.txt > ci-requirements.txt
-          pip install -r ci-requirements.txt
-      # The API is mocked: no key, no quota.
-      - name: Test llm_eval
-        run: python -m pytest llm_eval/tests -q
-      - name: Test src/transform.py
-        run: python src/transform.py
+      - name: Install dependencies
+        run: pip install -r requirements-dev.txt
+      # The LLM API is mocked: no key, no quota.
+      - name: Run all tests
+        run: python -m pytest -q

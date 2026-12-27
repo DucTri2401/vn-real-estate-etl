@@ -1,0 +1,4 @@
+# Everything above, plus tests and notebooks
+-r requirements.txt
+jupyter==1.1.1
+pytest==9.2.0
